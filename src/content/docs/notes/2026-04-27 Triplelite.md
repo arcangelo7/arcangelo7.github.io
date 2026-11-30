@@ -22,7 +22,7 @@ Stesse triple in 4 posti:
 
 1. finder.graph, cache grande condivisa
 2. subgraph temporaneo, vive durante `__init__`, poi GC'd
-3. GraphEntity.g, TripleLite per-entità in oc\_ocdm
+3. GraphEntity.g, TripleLite per-entità in oc_ocdm
 4. `GraphEntity._preexisting_triples`, frozenset per calcolo diff
 
 No buono.
@@ -55,7 +55,7 @@ Peak Memory (RSS): 53809.9 MB
 
 ![Pasted image 20260424105623.png](../../../assets/notes/attachments/pasted-image-20260424105623.png)
 
-### OC\_OCDM
+### OC_OCDM
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><img src="https://avatars.githubusercontent.com/u/42008604?v=4" style="width: 32px; height: 32px; border-radius: 50%;" alt="arcangelo7" /><div><strong style="display: block; color: #1f2328;">arcangelo7</strong><span style="font-size: 0.85em; color: #656d76;">Apr 14, 2026</span><span style="font-size: 0.85em; color: #656d76;"> &middot; </span><a href="https://github.com/opencitations/oc_ocdm" style="font-size: 0.85em; color: #0969da; text-decoration: none;">opencitations/oc_ocdm</a></div></div><div style="margin: 12px 0; color: #1f2328;"><p>refactor!: replace rdflib Graph/URIRef with lightweight LightGraph/str</p>
 <p>BREAKING CHANGE: entity.res is now str (was URIRef), entity.g is now
@@ -302,7 +302,7 @@ Indicizzare Qlever per i dati di Meta (no provenance) ha impiegato su produzione
 
 Documento di domande aperte per la stesura del rulebook della federazione GRAPHIA, organizzato per WP. Bisogna farne la review, commentandolo.
 
-[https://docs.google.com/document/d/1g1N2W4ks59yTnSUG2oSKZyd\_bVdVxyJRsec8EwbEuLQ/edit?tab=t.0#heading=h.tag7a4psw9w](https://docs.google.com/document/d/1g1N2W4ks59yTnSUG2oSKZyd_bVdVxyJRsec8EwbEuLQ/edit?tab=t.0#heading=h.tag7a4psw9w)
+[https://docs.google.com/document/d/1g1N2W4ks59yTnSUG2oSKZyd_bVdVxyJRsec8EwbEuLQ/edit?tab=t.0#heading=h.tag7a4psw9w](https://docs.google.com/document/d/1g1N2W4ks59yTnSUG2oSKZyd_bVdVxyJRsec8EwbEuLQ/edit?tab=t.0#heading=h.tag7a4psw9w)
 
 ### RAMOSE
 
@@ -338,7 +338,7 @@ GET /skgif/v1/products/br/0612058700
 * Per la lingua metto none, giusto?
 * Per il publisher lo metto il rank?
 * Al momento l'operazione products è nei test del repo di ramose. Devo metto gli hf di skg-if? Quale sarà l'endpoint in produzione?
-* Abbiamo un jsonschema per validare gli output di SKG-IF? La validazione fatta su skg-id/api è overkill [https://github.com/skg-if/api/blob/main/.github/scripts/validate\_files.py](https://github.com/skg-if/api/blob/main/.github/scripts/validate_files.py)
+* Abbiamo un jsonschema per validare gli output di SKG-IF? La validazione fatta su skg-id/api è overkill [https://github.com/skg-if/api/blob/main/.github/scripts/validate_files.py](https://github.com/skg-if/api/blob/main/.github/scripts/validate_files.py)
 
 ### Pubblicazioni
 
@@ -352,5 +352,5 @@ GET /skgif/v1/products/br/0612058700
 ### Altro
 
 * [https://w3id.org/oc/ontology/context.jsonld](https://w3id.org/oc/ontology/context.jsonld) questo è rotto. Come si aggiusta?
-* Per evitare confusione a noi stessi e anche agli altri, io comincerei a marcare come archiviati/deprecati i repository che non stiamo più mantenendo. Tra questi c'è il corpus e aggiungerei anche le virtuoso\_utilities che non servono più.
+* Per evitare confusione a noi stessi e anche agli altri, io comincerei a marcare come archiviati/deprecati i repository che non stiamo più mantenendo. Tra questi c'è il corpus e aggiungerei anche le virtuoso_utilities che non servono più.
   [https://github.com/opencitations/corpus](https://github.com/opencitations/corpus). Che ne pensate?

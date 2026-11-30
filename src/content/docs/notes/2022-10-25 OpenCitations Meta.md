@@ -30,7 +30,7 @@ head:
     <aside>
     ⚠️
 
-  L’archivio [2021-11-15T031921\_0-4\_1.zip](https://figshare.com/articles/dataset/Crossref_Open_Citation_Index_CSV_dataset_of_the_provenance_information_of_all_the_citation_data/6741431?file=31555370) del dump di provenance in formato csv e l’archivio [2021-11-15T031921\_0-4\_1-10.zip](https://figshare.com/articles/dataset/Crossref_Open_Citation_Index_N-Triples_dataset_of_the_provenance_information_of_all_the_citation_data/6741446?file=31555349) in formato nquads contengono dati e non provenance
+  L’archivio [2021-11-15T031921_0-4_1.zip](https://figshare.com/articles/dataset/Crossref_Open_Citation_Index_CSV_dataset_of_the_provenance_information_of_all_the_citation_data/6741431?file=31555370) del dump di provenance in formato csv e l’archivio [2021-11-15T031921_0-4_1-10.zip](https://figshare.com/articles/dataset/Crossref_Open_Citation_Index_N-Triples_dataset_of_the_provenance_information_of_all_the_citation_data/6741446?file=31555349) in formato nquads contengono dati e non provenance
 
     </aside>
 
@@ -42,8 +42,8 @@ head:
   * Ho aggiunto dei **test**
   * Il codice si lancia da **linea di comando**
   * È sul mio repo personale di **Github**
-  * Mi sono permesso di modificare la **convenzione dei nomi** dei file di provenance. Includevano i **due punti**, ad esempio “2019-10-21T22:41:20\_1.csv”. Tuttavia, i due punti sono un **carattere riservato** su filesystem **NTFS** (non su **ext**).
-    * Ho applicato ai nomi dei file la stessa convenzione già usata per i nomi degli archivi, sostituendo i due punti con trattino basso e usando come separatore del numero sequenziale il trattino, ad esempio “2019-10-21T22\_41\_20-1.csv”
+  * Mi sono permesso di modificare la **convenzione dei nomi** dei file di provenance. Includevano i **due punti**, ad esempio “2019-10-21T22:41:20_1.csv”. Tuttavia, i due punti sono un **carattere riservato** su filesystem **NTFS** (non su **ext**).
+    * Ho applicato ai nomi dei file la stessa convenzione già usata per i nomi degli archivi, sostituendo i due punti con trattino basso e usando come separatore del numero sequenziale il trattino, ad esempio “2019-10-21T22_41_20-1.csv”
   * I nuovi dati di provenance si trovano su oc-ficlit nelle directory `/srv/meta/coci_prov_csv_tz` e `/srv/meta/coci_prov_nquads`
 * Ho aggiornato i materiali della **seconda lezione** di **laboratorio**
   * Invece di usare a e b come variabili, ho introdotto una **narrativa** basata sui **pianeti** per spiegare i vari concetti
@@ -57,7 +57,7 @@ head:
 
 * Devo aggiungere il fuso orario anche alla provenance di CCC e OCC?
 * Aggiungere il fuso orario all’ultimo dump di COCI significa aggiungerlo a tutti i dump, perché, l’ultimo dump li comprende tutti. Ora bisogna modificare tutti gli upload aggiungendo, per ciascuna versione, solo gli archivi pertinenti. È un’operazione tediosa, se volete la faccio io.
-* Bisogna modificare il codice che genera i nuovi dump perché aggiunga il fuso orario. Basta modificare oc\_ocdm o c’è da toccare altro?
+* Bisogna modificare il codice che genera i nuovi dump perché aggiunga il fuso orario. Basta modificare oc_ocdm o c’è da toccare altro?
 * Che differenza c’è tra NIH e PMC-OA?
 
 ## Rubrica cose da pazzi

@@ -95,7 +95,7 @@ editUrl: false
 
     ```
 
-    * I pattern li ho presi da oc\_idmanager
+    * I pattern li ho presi da oc_idmanager
     * OpenAlex Journal Id ≠ work id (W, S)
 
 ### DSH
@@ -393,7 +393,7 @@ WHERE {
 
 ## Domande
 
-* [https://github.com/opencitations/oc\_ds\_converter/blob/main/oc\_ds\_converter/oc\_idmanager/ror.py](https://github.com/opencitations/oc_ds_converter/blob/main/oc_ds_converter/oc_idmanager/ror.py) URL opzionale in ROR? Perché non come ORCID?
+* [https://github.com/opencitations/oc_ds_converter/blob/main/oc_ds_converter/oc_idmanager/ror.py](https://github.com/opencitations/oc_ds_converter/blob/main/oc_ds_converter/oc_idmanager/ror.py) URL opzionale in ROR? Perché non come ORCID?
 * In fase di merge prefero il self su tutto?
 * In fase di test come gestisco creazione di tabelle che sono query SQL?
 * Che fare se lo schema della tabella non coincide con quello rml?

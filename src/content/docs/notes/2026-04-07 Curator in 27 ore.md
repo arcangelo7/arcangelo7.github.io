@@ -9,12 +9,12 @@ editUrl: false
 
 > QLever's data structures for the original triples are highly compressed and optimized for query processing. The data structures for the update triples are currently less optimized. The performance difference is negligible when the number of update triples is small compared to the number of original triples, but it becomes significant when there are many update triples. ([https://docs.qlever.dev/rebuild-index/](https://docs.qlever.dev/rebuild-index/))
 
-| Fase                 | Tempo per file (su 43 file) |
-| -------------------- | --------------------------- |
-| collect\_identifiers | 340-490s                    |
-| storage              | 150s → 1623s                |
+| Fase                | Tempo per file (su 43 file) |
+| ------------------- | --------------------------- |
+| collect_identifiers | 340-490s                    |
+| storage             | 150s → 1623s                |
 
-collect\_identifiers resta stabile (nel suo fare schifo). storage cresce drammaticamente.
+collect_identifiers resta stabile (nel suo fare schifo). storage cresce drammaticamente.
 
 > To rebuild the index efficiently, QLever provides the command qlever rebuild-index, which directly rebuilds the index from the existing data structures. With a Ryzen 9 9950X (16 cores) and NVMe SSD, this takes less than one minute for 500 million triples.
 
@@ -79,7 +79,7 @@ max traversal depth reached during subgraph resolution.</p></div><div style="dis
 
 27 ore per la fase di curatela relativa a 2.7 milioni di righe di CSV. Ottimo che la massima ricorsione raggiunta nello scoprire nuovi soggetti di cui recuperare il grafo sia quella attesa
 
-### oc\_ds\_converter
+### oc_ds_converter
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><div><strong style="display: block; color: #1f2328;">arcangelo7</strong><span style="font-size: 0.85em; color: #656d76;">Mar 25, 2026</span><span style="font-size: 0.85em; color: #656d76;"> &middot; </span><a href="https://github.com/opencitations/oc_ds_converter" style="font-size: 0.85em; color: #0969da; text-decoration: none;">opencitations/oc_ds_converter</a></div></div><div style="margin: 12px 0; color: #1f2328;"><p>fix(crossref): skip citing entities without DOI references</p></div><div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85em;"><span style="font-family: monospace; color: #1a7f37; font-weight: 600;">+94</span><span style="font-family: monospace; color: #cf222e; font-weight: 600;">-2</span><a href="https://github.com/opencitations/oc_ds_converter/commit/f2f16b889059ec1fb7ce867b0c2c51b04d356901" style="color: #0969da; text-decoration: none; font-weight: 500;">f2f16b8</a></div></div>
 
@@ -113,7 +113,7 @@ LOL ![Pasted image 20260402231036.png](../../../assets/notes/attachments/pasted-
 
 [https://opencitations.github.io/ramose/coverage/](https://opencitations.github.io/ramose/coverage/)
 
-[https://github.com/opencitations/oc\_api/pull/32](https://github.com/opencitations/oc_api/pull/32)
+[https://github.com/opencitations/oc_api/pull/32](https://github.com/opencitations/oc_api/pull/32)
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><img src="https://avatars.githubusercontent.com/u/42008604?v=4" style="width: 32px; height: 32px; border-radius: 50%;" alt="arcangelo7" /><div><strong style="display: block; color: #1f2328;">arcangelo7</strong><span style="font-size: 0.85em; color: #656d76;">Apr 4, 2026</span><span style="font-size: 0.85em; color: #656d76;"> &middot; </span><a href="https://github.com/opencitations/ramose" style="font-size: 0.85em; color: #0969da; text-decoration: none;">opencitations/ramose</a></div></div><div style="margin: 12px 0; color: #1f2328;"><p>feat: add multi-source SPARQL, SPARQL Anything, OpenAPI export, and pluggable formats</p>
 <p>Based on: opencitations/ramose#20 and the extensions-feature branch.</p>
@@ -123,7 +123,7 @@ LOL ![Pasted image 20260402231036.png](../../../assets/notes/attachments/pasted-
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><div><strong style="display: block; color: #1f2328;">arcangelo7</strong><span style="font-size: 0.85em; color: #656d76;">Mar 25, 2026</span><span style="font-size: 0.85em; color: #656d76;"> &middot; </span><a href="https://github.com/opencitations/index" style="font-size: 0.85em; color: #0969da; text-decoration: none;">opencitations/index</a></div></div><div style="margin: 12px 0; color: #1f2328;"><p>chore: set up REUSE 3.3 license compliance</p></div><div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85em;"><span style="font-family: monospace; color: #1a7f37; font-weight: 600;">+759</span><span style="font-family: monospace; color: #cf222e; font-weight: 600;">-768</span><a href="https://github.com/opencitations/index/commit/af81fb6d3ca2c7e180285dc42af279f42b910f32" style="color: #0969da; text-decoration: none; font-weight: 500;">af81fb6</a></div></div>
 
-### oc\_ocdm
+### oc_ocdm
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><img src="https://avatars.githubusercontent.com/u/42008604?v=4" style="width: 32px; height: 32px; border-radius: 50%;" alt="arcangelo7" /><div><strong style="display: block; color: #1f2328;">arcangelo7</strong><span style="font-size: 0.85em; color: #656d76;">Mar 28, 2026</span><span style="font-size: 0.85em; color: #656d76;"> &middot; </span><a href="https://github.com/opencitations/oc_ocdm" style="font-size: 0.85em; color: #0969da; text-decoration: none;">opencitations/oc_ocdm</a></div></div><div style="margin: 12px 0; color: #1f2328;"><p>fix(graph)!: make res_type a required parameter in GraphEntity</p>
 <p>res_type was incorrectly defaulting to None despite being mandatory for

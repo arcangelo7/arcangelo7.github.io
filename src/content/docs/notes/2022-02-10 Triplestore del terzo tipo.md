@@ -5,7 +5,7 @@ editUrl: false
 
 ## Cosa ho fatto
 
-1. È ora possibile specificare gli argomenti di [\*\*crossref\_process](https://github.com/opencitations/meta/blob/master/run/crossref_process.py)\*\* sia tramite linea di comando che tramite [file](https://github.com/opencitations/meta/blob/master/config/crossref_config.yaml) di **configurazione** **YAML** (che è stato documentato nel [README](https://github.com/opencitations/meta/blob/master/README.md)).
+1. È ora possibile specificare gli argomenti di [\*\*crossref_process](https://github.com/opencitations/meta/blob/master/run/crossref_process.py)\*\* sia tramite linea di comando che tramite [file](https://github.com/opencitations/meta/blob/master/config/crossref_config.yaml) di **configurazione** **YAML** (che è stato documentato nel [README](https://github.com/opencitations/meta/blob/master/README.md)).
    * Se si specifica l’argomento opzionale —config, gli altri argomenti altrimenti obbligatori diventano opzionali.
 
      ```python
@@ -16,7 +16,7 @@ editUrl: false
                                  help='Crossref json files directory')
      ```
 
-2. Ora [\*\*coci\_process](https://github.com/opencitations/meta/blob/master/run/coci_process.py)\*\* processa indifferentemente file CSV e file **zip**.
+2. Ora [\*\*coci_process](https://github.com/opencitations/meta/blob/master/run/coci_process.py)\*\* processa indifferentemente file CSV e file **zip**.
 
 3. Ho aggiornato la lista dei DOI richiesti tramite il dump di **COCI** di **gennaio**. I DOI sono passati da 69,897,399 a 71,337,644.
 
@@ -35,7 +35,7 @@ editUrl: false
 
       Inoltre, tale soluzione permette di dividere le riviste su più CSV, in modo da che Meta possa elaborarli in multi-processing.
 
-   3. Nuovo **plugin [prepare\_multiprocess](https://github.com/opencitations/meta/blob/master/run/prepare_multiprocess.py)**, il quale esegue tutte le operazioni in preparazione al multiprocess di Meta. Questo plugin si lancia specificando il percorso dello **stesso identico** file di configurazione che si vuole utilizzare per **Meta**.
+   3. Nuovo **plugin [prepare_multiprocess](https://github.com/opencitations/meta/blob/master/run/prepare_multiprocess.py)**, il quale esegue tutte le operazioni in preparazione al multiprocess di Meta. Questo plugin si lancia specificando il percorso dello **stesso identico** file di configurazione che si vuole utilizzare per **Meta**.
 
       ```bash
       python -m meta.run.prepare_multiprocess -c path/to/meta_config.yaml
@@ -46,11 +46,11 @@ editUrl: false
       1. Genera i CSV di input contenenti tutte le riviste già deduplicate in una cartella temporanea della directory corrente.
       2. Lancia Meta sui CSV in tale directory temporanea.
       3. Cancella la directory temporanea.
-      4. Divide i CSV grezzi per publisher e li sostituisce a quelli di input. I CSV grezzi di input vengono spostati in un cartella chiamata {nome\_cartella\_originale}\_old.
+      4. Divide i CSV grezzi per publisher e li sostituisce a quelli di input. I CSV grezzi di input vengono spostati in un cartella chiamata {nome_cartella_originale}\_old.
 
-6. [csv\_generator](https://github.com/opencitations/meta/blob/master/run/csv_generator.py) **non** include nei csv in output generati a partire dal triplestore le risorse bibliografiche di tipo journal issue, journal volume, journal, book set, book series, book part e book section.
+6. [csv_generator](https://github.com/opencitations/meta/blob/master/run/csv_generator.py) **non** include nei csv in output generati a partire dal triplestore le risorse bibliografiche di tipo journal issue, journal volume, journal, book set, book series, book part e book section.
 
-7. Ho aggiunto dei test per csv\_generator e prepare\_multiprocess e ho scritto la documentazione di entrambi moduli (rst + README).
+7. Ho aggiunto dei test per csv_generator e prepare_multiprocess e ho scritto la documentazione di entrambi moduli (rst + README).
 
 8. Ho inviduato i tipi di risorsa bibliografica previsti da Crossref e non dall’OCDM. Li riporto per id:
    * peer-review
@@ -106,12 +106,12 @@ editUrl: false
 ## Domande
 
 1. Come faccio a modificare l’OCDM?
-2. Mi è capitato di trovare più volte, per riviste diverse, l’**ISSN 0000-0000**. Questo ISSN risulta valido utilizzando le funzioni is\_valid e \_\_check\_digit di [ISSNManager](https://github.com/opencitations/meta/blob/master/lib/id_manager/issnmanager.py). Tuttavia, a me sembra un placeholder, come il Test Account di cui abbiamo parlato nell’articolo per *Scientometrics*, e credo che vada rimosso, perché fonde in un’unica rivista decine di riviste diverse. Cosa ne pensi?
+2. Mi è capitato di trovare più volte, per riviste diverse, l’**ISSN 0000-0000**. Questo ISSN risulta valido utilizzando le funzioni is_valid e \_\_check_digit di [ISSNManager](https://github.com/opencitations/meta/blob/master/lib/id_manager/issnmanager.py). Tuttavia, a me sembra un placeholder, come il Test Account di cui abbiamo parlato nell’articolo per *Scientometrics*, e credo che vada rimosso, perché fonde in un’unica rivista decine di riviste diverse. Cosa ne pensi?
 3. È possibile usare Crossref per verificare la validità di un ISSN (o di un ISBN) e ottenere il nome autorevole di una rivista? Ad esempio, tramite [https://api.crossref.org/journals/0892-7790](https://api.crossref.org/journals/0892-7790).
 4. Al momento i CSV in output di Meta non riportano il MetaID di volume e issue, immagino per privilegiare la leggibilità. Sei d’accordo?
 5. Al momento Meta riceve sempre CSV filtrati per *wanted DOIs*, perché tali CSV sono generati tramite uno script che riceve i *wanted DOIs* come argomento. Tuttavia, Meta non possiede tale argomento, ma penso che dovrei aggiungerlo, perché Meta è un software generico, giusto?
 6. Cosa ci si aspetta che accada quando il parametro `rdf_output_in_chunks` di Meta viene specificato a False?
-7. Durante il multi-processo lo stesso info\_dir viene letto contemporaneamente da due processi, quindi due processi pensano, per esempio, che esistano 200 br e che occorra creare la 201. Lo stesso vale per la provenance. In poche parole, a me sembra che Meta non possa funzionare in multi-processo perché oc\_ocdm non è *thread safe*. Mi sfugge qualcosa?
+7. Durante il multi-processo lo stesso info_dir viene letto contemporaneamente da due processi, quindi due processi pensano, per esempio, che esistano 200 br e che occorra creare la 201. Lo stesso vale per la provenance. In poche parole, a me sembra che Meta non possa funzionare in multi-processo perché oc_ocdm non è *thread safe*. Mi sfugge qualcosa?
 8. Domande relative ai triplestore:
    1. Ti risulta che utilizzando il Fuseki le query vengano eseguite solo sul grafo di default? Sai come configurarlo in modo che le query vengano eseguite di default sull’unione dei grafi?
    2. QLever non supporta le query di UPDATE, mentre GraphDB Free è limitato a due query in parallelo, quindi sono entrambi inutilizzabili per la cache, che effettua query di UPDATE in parallelo. Cosa ne pensi?

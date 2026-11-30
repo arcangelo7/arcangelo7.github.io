@@ -5,12 +5,12 @@ editUrl: false
 
 ## Cosa ho fatto
 
-* Ecco quali funzionalità di Meta sono state testate con successo su oc\_ficlit:
+* Ecco quali funzionalità di Meta sono state testate con successo su oc_ficlit:
   * Generazione dell’input di Meta a partire dal dump di Crossref
   * Preparazione al multiprocess
 * Risolto un bug nella preparazione al multiprocess per cui venivano paradossalmente introdotte entità conflittuali. Il problema si risolve preprocessando le venue in single-process, poiché possono comparire in più file contemporaneamente, mentre gli autori possono essere preprocessati in multi-process.
 * In precedenza venivano preprocessate tutte le venue multi-publisher con relativi volumi e issue e tutti gli autori ed editor, dopodiché i dati venivano divisi per casa editrice in modo da poter essere elaborati da più processi in sicurezza.
-  * Tale sistema si è dimostrato fallimentare dai miei test su oc\_ficlit, perché si vengono a creare file CSV che pesano GB, come quello relativo all’”American Physical Society”, e altri con una riga sola, come quello relativo a “Sci-Comm Consulting Ltd”. I file più massicci fanno sì che in multi-process con 10 workers oc\_ficlit finisca la RAM.
+  * Tale sistema si è dimostrato fallimentare dai miei test su oc_ficlit, perché si vengono a creare file CSV che pesano GB, come quello relativo all’”American Physical Society”, e altri con una riga sola, come quello relativo a “Sci-Comm Consulting Ltd”. I file più massicci fanno sì che in multi-process con 10 workers oc_ficlit finisca la RAM.
   * Per risolvere questo problema, ora vengono preprocessate tutte le venue (in single-process) e tutti i publisher, che sono appena 14,367 e con 24 workers sulla mia macchina si processano in appena 2 minuti.
   * I publisher vengono precaricati sul triplestore come gli autori e gli editor, quindi come semplici agenti responsabili senza ruolo e senza risorsa bibliografica associata.
 * Ho implementato un sistema di **cache** anche per il plugin che genera l’input di Meta a partire dal dump di **Crossref**. Tale sistema è analogo a quello di Meta e funziona sia se il dump è compresso sia se è decompresso.
@@ -44,7 +44,7 @@ editUrl: false
 
     [https://github.com/RDFLib/rdflib/issues/1282](https://github.com/RDFLib/rdflib/issues/1282)
 
-    [benchmarks\_before\_after\_multi\_threading.xlsx](08-04-2022%20Time-agnostic-library%20+300%25%207ac33a7161ba4cdfa13ff8d639cdec4c/benchmarks_before_after_multi_threading.xlsx)
+    [benchmarks_before_after_multi_threading.xlsx](08-04-2022%20Time-agnostic-library%20+300%25%207ac33a7161ba4cdfa13ff8d639cdec4c/benchmarks_before_after_multi_threading.xlsx)
 
   * Ho dovuto modificare il parametro di configurazione relativo alla cache, per consentire la distinzione tra endpoint di lettura e scrittura. Infatti, GraphDB ha due endpoint separati per le due operazioni.
 
@@ -59,4 +59,4 @@ editUrl: false
 
 * Esiste un modo per ricavare il nome del triplestore dall’URL dell’endpoint? Per fare l’esempio di Blazegraph, nei metadati di una risposta HTTP si legge semplicemente che il server è ‘Jetty(9.4.z-SNAPSHOT)’, ovvero un generico server basato su Java, che viene usato anche da altri triplestore.
 * Nel file di configurazione YAML gli indici testuali sono di mutua esclusione e se ne può specificare al massimo uno. Tuttavia, non c’è niente nel formato YAML che forzi questo comportamento, che io sappia. Qualche idea su come evitare che l’utente sbagli e specifichi più di un indice?
-* Il processo master conta come processo? In altre parole, se l’utente specifica 24 nel parametro max\_workers del file di configurazione di Meta si aspetta che vengano processati 24 CSV contemporaneamente o che ci siano al massimo 24 processi? Perché nel secondo caso i file processati contemporaneamente saranno 23, a cui si aggiunge il processo master che coordina gli altri. Il problema della seconda opzione è che, se l’utente indica 2 nel parametro max\_workers, i file di input vengono paradossalmente processati in single-process. Cosa ne pensate?
+* Il processo master conta come processo? In altre parole, se l’utente specifica 24 nel parametro max_workers del file di configurazione di Meta si aspetta che vengano processati 24 CSV contemporaneamente o che ci siano al massimo 24 processi? Perché nel secondo caso i file processati contemporaneamente saranno 23, a cui si aggiunge il processo master che coordina gli altri. Il problema della seconda opzione è che, se l’utente indica 2 nel parametro max_workers, i file di input vengono paradossalmente processati in single-process. Cosa ne pensate?

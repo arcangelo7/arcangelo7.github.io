@@ -7,7 +7,7 @@ editUrl: false
 
 ## Domande
 
-**oc\_meta**
+**oc_meta**
 
 * Peso
   * ZIP

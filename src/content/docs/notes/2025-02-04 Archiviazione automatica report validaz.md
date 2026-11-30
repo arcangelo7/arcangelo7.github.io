@@ -94,19 +94,19 @@ crowdsourcing_ingestion_data/
 
 * Il responsible agent è una roba tipo [https://api.github.com/user/42008604](https://api.github.com/user/42008604)
 
-* Ho implementato un sistema di archiviazione automatica per i report di validazione basato su file di configurazione ([https://github.com/opencitations/crowdsourcing/blob/main/archive\_config.yaml](https://github.com/opencitations/crowdsourcing/blob/main/archive_config.yaml)). È possibile definire:
+* Ho implementato un sistema di archiviazione automatica per i report di validazione basato su file di configurazione ([https://github.com/opencitations/crowdsourcing/blob/main/archive_config.yaml](https://github.com/opencitations/crowdsourcing/blob/main/archive_config.yaml)). È possibile definire:
 
   * La frequenza di archiviazione.
   * Il numero di report necessari per attivare l'archiviazione.
   * Quanti report archiviare in una singola operazione su Zenodo.
   * Una serie di metadati di base.
 
-  Quando viene raggiunto il numero massimo di report, l'archiviazione su Zenodo parte automaticamente. I link nelle issue ([https://github.com/arcangelo7/crowdsourcing/issues/35](https://github.com/arcangelo7/crowdsourcing/issues/35)) rimangono funzionanti perché puntano a una pagina HTML unica ([https://github.com/opencitations/crowdsourcing/blob/main/docs/validation\_reports/index.html](https://github.com/opencitations/crowdsourcing/blob/main/docs/validation_reports/index.html)), che legge un parametro `report` per identificare il file. Un indice ([https://github.com/arcangelo7/crowdsourcing/blob/main/docs/validation\_reports/index.json](https://github.com/arcangelo7/crowdsourcing/blob/main/docs/validation_reports/index.json)) tiene traccia sia dei report su GitHub che di quelli archiviati su Zenodo. Per i report su Zenodo, l'indice memorizza due URL:
+  Quando viene raggiunto il numero massimo di report, l'archiviazione su Zenodo parte automaticamente. I link nelle issue ([https://github.com/arcangelo7/crowdsourcing/issues/35](https://github.com/arcangelo7/crowdsourcing/issues/35)) rimangono funzionanti perché puntano a una pagina HTML unica ([https://github.com/opencitations/crowdsourcing/blob/main/docs/validation_reports/index.html](https://github.com/opencitations/crowdsourcing/blob/main/docs/validation_reports/index.html)), che legge un parametro `report` per identificare il file. Un indice ([https://github.com/arcangelo7/crowdsourcing/blob/main/docs/validation_reports/index.json](https://github.com/arcangelo7/crowdsourcing/blob/main/docs/validation_reports/index.json)) tiene traccia sia dei report su GitHub che di quelli archiviati su Zenodo. Per i report su Zenodo, l'indice memorizza due URL:
 
   1. L'URL diretto dell'API di Zenodo per accedere immediatamente al contenuto del file
   2. Il DOI del record come fallback nel caso l'accesso diretto non sia disponibile
 
-  I report di validazione contengono l'id della issue nel nome (es. validation\_issue\_42.html), per essere facilmente ritrovabili e per mantenere il collegamento con la issue originale.
+  I report di validazione contengono l'id della issue nel nome (es. validation_issue_42.html), per essere facilmente ritrovabili e per mantenere il collegamento con la issue originale.
 
   Quando un utente accede a un report attraverso il link in una issue, la pagina HTML:
 

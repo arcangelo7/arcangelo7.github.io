@@ -11,7 +11,7 @@ editUrl: false
     * Sqlite.Curson non è pickable → Redis
     * Processi totalmente indipendenti tra di loro. Ciascuno ha il suo dizionario doi-orcid
     * Ogni processo crea il suo collegamento a redis
-  * Ho aggiornato Meta e oc\_ocdm e OCDM con i nuovi tipi
+  * Ho aggiornato Meta e oc_ocdm e OCDM con i nuovi tipi
 * Articolo **SWJ**
   * C'è un problema legato al consumo di memoria:
     * chunk più piccolo per il salvataggio su file e salvare

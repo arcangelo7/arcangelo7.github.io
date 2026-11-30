@@ -7,7 +7,7 @@ editUrl: false
 
 * Ho scritto la prima versione del progetto di dottorato.
 * Ho contribuito all’articolo per TPDL.
-* Ho trovato un conflitto nell’output di oc\_meta. Ecco come si è verificato.
+* Ho trovato un conflitto nell’output di oc_meta. Ecco come si è verificato.
   1. Una br con editor senza ORCID viene caricata sul triplestore.
   2. Quell’agente responsabile era già presente nel triplestore con ORCID.
   3. Quindi, ci sono due agenti responsabili con due MetaID diversi, uno senza ORCID e l’altro con ORCID, che sono la stessa persona.
@@ -17,8 +17,8 @@ editUrl: false
 
 ## Domande
 
-* Sto continuando a stoppare e riavviare oc\_meta ogni volta che trovo entità conflittuali dovute al mio codice. Le entità conflittuali non sono errori irrisolvibili, si possono fondere a posteriori. Ritenete che io debba risolverle a posteriori o siete d’accordo sul riavviare oc\_meta ogni volta? Anche in vista della rilascio annunciato nel Q3 2022.
-* Ci sono entità bibliografiche che hanno un identificatore in comune e che oc\_meta considera come la stessa entità, ma che in realtà appartengono a venue e case editrici differenti.
+* Sto continuando a stoppare e riavviare oc_meta ogni volta che trovo entità conflittuali dovute al mio codice. Le entità conflittuali non sono errori irrisolvibili, si possono fondere a posteriori. Ritenete che io debba risolverle a posteriori o siete d’accordo sul riavviare oc_meta ogni volta? Anche in vista della rilascio annunciato nel Q3 2022.
+* Ci sono entità bibliografiche che hanno un identificatore in comune e che oc_meta considera come la stessa entità, ma che in realtà appartengono a venue e case editrici differenti.
   * Di conseguenza, informazioni rilevanti solo per una delle due edizioni vengono associate all’altra, come la venue o la data.
   * Per esempio, *Video Theory* di Andreas Treske è stato pubblicato sia da de Gruyter che da Transcript Verlag, con due DOI diversi, ma con un ISBN in comune.
     * Le venue e le date sono diverse, ma su OCMeta risulterà solo la prima informazione trovata nei CSV e la seconda verrà scartata.

@@ -74,7 +74,7 @@ editUrl: false
 
   16. [10.2111/1551-5028(2004)057\[0546:sdiamr\]2.0.co;2](https://opencitations.net/index/coci/api/v1/references/10.2111/1551-5028\(2004\)057%5C%5B0546:sdiamr%5C%5D2.0.co;2) →
 
-      [10.2458/azu\_jrm\_v57i5\_pelster](https://doi.org/10.2458/azu_jrm_v57i5_pelster)
+      [10.2458/azu_jrm_v57i5_pelster](https://doi.org/10.2458/azu_jrm_v57i5_pelster)
 
       Il DOI invalido non si corregge rimuovendo i backslash
 

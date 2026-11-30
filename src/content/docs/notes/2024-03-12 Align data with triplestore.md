@@ -40,8 +40,8 @@ editUrl: false
     * Triple mancanti
       * Differenza nel datatype delle date
 
-        * Ho testato oc\_ocdm e il datatype della data viene registrato correttamente nell’RDF. Il datatype viene ricavato automaticamente da oc\_ocdm a partire dalla data in formato ISO. Date senza datatype, in teoria, non dovrebbero mai essercene nell’RDF. Com’è possibile che ce ne siano?
+        * Ho testato oc_ocdm e il datatype della data viene registrato correttamente nell’RDF. Il datatype viene ricavato automaticamente da oc_ocdm a partire dalla data in formato ISO. Date senza datatype, in teoria, non dovrebbero mai essercene nell’RDF. Com’è possibile che ce ne siano?
         * Infatti, altre entità hanno il datatype per le date
         * Ho lanciato Meta in multiprocessing che un input di test e i datatype delle date sono stati registrati correttamente nell’RDF
 
-        [https://github.com/opencitations/oc\_meta/issues/21](https://github.com/opencitations/oc_meta/issues/21)
+        [https://github.com/opencitations/oc_meta/issues/21](https://github.com/opencitations/oc_meta/issues/21)

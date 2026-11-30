@@ -6,12 +6,12 @@ editUrl: false
 ## Cosa ho fatto
 
 1. Ho integrato **time-agnostic-library** in Meta:
-   * Se un MetaId non è presente sul triplestore, ora viene cercato anche nella **provenance**. In particolare, il nuovo metodo [retrieve\_metaid\_from\_merged\_entity](https://github.com/opencitations/meta/blob/714b4079862f6bcf4a6c72c4a4f6c443d48117e0/lib/finder.py#L146) controlla se l’entità corrispondente sia stata **cancellata** a seguito di una **fusione**. Se sì, il MetaId dell’entità risultante dalla fusione viene sostituito al MetaId dell’entità in input cancellata a seguito della fusione. Come?
+   * Se un MetaId non è presente sul triplestore, ora viene cercato anche nella **provenance**. In particolare, il nuovo metodo [retrieve_metaid_from_merged_entity](https://github.com/opencitations/meta/blob/714b4079862f6bcf4a6c72c4a4f6c443d48117e0/lib/finder.py#L146) controlla se l’entità corrispondente sia stata **cancellata** a seguito di una **fusione**. Se sì, il MetaId dell’entità risultante dalla fusione viene sostituito al MetaId dell’entità in input cancellata a seguito della fusione. Come?
      1. Viene ricostruita la storia dell’entità in input.
      2. Vengono cercati tutti gli snapshot derivanti dal **penultimo** snapshot della storia ricostruita.
      3. Se c’è uno snapshot relativo a un MetaId diverso da quello in input, quello snapshot è una specializzazione dell’entità risultante dalla fusione.
 
-   * Il metodo [retrieve\_metaid\_from\_merged\_entity](https://github.com/opencitations/meta/blob/714b4079862f6bcf4a6c72c4a4f6c443d48117e0/lib/finder.py#L146) è stato testato e documentato.
+   * Il metodo [retrieve_metaid_from_merged_entity](https://github.com/opencitations/meta/blob/714b4079862f6bcf4a6c72c4a4f6c443d48117e0/lib/finder.py#L146) è stato testato e documentato.
 
    * Un MetaID coinvolto in un merge viene trovato indipendentemente dal campo in cui compare il MetaID (’id’, ‘author’, ‘editor’, ‘venue’, ‘volume’, ‘issue’, ‘publisher’).
 
@@ -28,12 +28,12 @@ editUrl: false
      cache_triplestore_url: ''
      ```
 
-   * Nuovo metodo di supporto in time-agnostic-library, [generate\_config\_file](https://github.com/opencitations/time-agnostic-library/blob/46ecb0381de7fc8b4e9a6dab3fe9e95c09a4aa14/src/time_agnostic_library/support.py#L52), che dati i parametri di configurazione genera un file aderente alla sintassi dei file di configurazione di time-agnostic-library.
+   * Nuovo metodo di supporto in time-agnostic-library, [generate_config_file](https://github.com/opencitations/time-agnostic-library/blob/46ecb0381de7fc8b4e9a6dab3fe9e95c09a4aa14/src/time_agnostic_library/support.py#L52), che dati i parametri di configurazione genera un file aderente alla sintassi dei file di configurazione di time-agnostic-library.
      * Questo metodo è utile per avere tutti i parametri di configurazione in un unico file, quello di Meta, e per generare al volo automaticamente quello di time-agnostic-library nella stessa directory di quello di Meta.
      * Se il file di configurazione di time-agnostic-library è già presente, non viene rigenerato.
 2. Ho riflettuto su quali campi del CSV in input di Meta rendere obbligatori in assenza di id. Ecco le mie proposte:
 
-   * Sono obbligatori i campi “title” e “author” (o “editor”) per le risorse di tipo book, dataset, dissertation, edited book, journal article, monograph, other, peer review, posted content, proceedings article, report, reference book. Anche pub\_date
+   * Sono obbligatori i campi “title” e “author” (o “editor”) per le risorse di tipo book, dataset, dissertation, edited book, journal article, monograph, other, peer review, posted content, proceedings article, report, reference book. Anche pub_date
      * ~~Il campo “author” è obbligatorio perché senza autori non ci sono citazioni.~~
    * Sono obbligatori i campi “title” e “venue” per le risorse di tipo book chapter, book part, book section, book track, reference entry.
    * Per quanto riguarda le risorse che possono contenerne altre e che **non** possono essere contenute a loro volta è obbligatorio solo il campo “title”.
@@ -42,39 +42,39 @@ editUrl: false
        * Forzare venue per component.
    * Per le risorse di tipo journal volume sono obbligatori i campi “venue” e “volume” o “venue” e “title”, per quelle di tipo journal issue sono obbligatori i campi “venue” e “issue” o “venue” e “title”.
 
-   | id | type                            | title | author | pub\_date | venue | volume | issue | page | publisher | editor |
-   | -- | ------------------------------- | ----- | ------ | --------- | ----- | ------ | ----- | ---- | --------- | ------ |
-   |    | book                            | M     | O      | M         |       |        |       |      |           | O      |
-   |    | dataset (or data file)          | M     | O      | M         |       |        |       |      |           | O      |
-   |    | dissertation                    | M     | O      | M         |       |        |       |      |           | O      |
-   |    | edited book                     | M     | O      | M         |       |        |       |      |           | O      |
-   |    | journal article                 | M     | O      | M         |       |        |       |      |           | O      |
-   |    | monograph                       | M     | O      | M         |       |        |       |      |           | O      |
-   |    | other                           | M     | O      | M         |       |        |       |      |           | O      |
-   |    | peer review                     | M     | O      | M         |       |        |       |      |           | O      |
-   |    | posted content (or web content) | M     | O      | M         |       |        |       |      |           | O      |
-   |    | proceedings article             | M     | O      | M         |       |        |       |      |           | O      |
-   |    | report                          | M     | O      | M         |       |        |       |      |           | O      |
-   |    | reference book                  | M     | O      | M         |       |        |       |      |           | O      |
-   |    | book chapter                    | M     |        |           | M     |        |       |      |           |        |
-   |    | book part                       | M     |        |           | M     |        |       |      |           |        |
-   |    | book section                    | M     |        |           | M     |        |       |      |           |        |
-   |    | book track                      | M     |        |           | M     |        |       |      |           |        |
-   |    | component                       | M     |        |           | M     |        |       |      |           |        |
-   |    | reference entry                 | M     |        |           | M     |        |       |      |           |        |
-   |    | book series                     | M     |        |           |       |        |       |      |           |        |
-   |    | book set                        | M     |        |           |       |        |       |      |           |        |
-   |    | journal                         | M     |        |           |       |        |       |      |           |        |
-   |    | proceedings                     | M     |        |           |       |        |       |      |           |        |
-   |    | proceedings series              | M     |        |           |       |        |       |      |           |        |
-   |    | report series                   | M     |        |           |       |        |       |      |           |        |
-   |    | standard                        | M     |        |           |       |        |       |      |           |        |
-   |    | standard series                 | M     |        |           |       |        |       |      |           |        |
-   |    | journal issue                   | O     |        |           | M     |        | O     |      |           |        |
-   |    | journal volume                  | O     |        |           | M     | O      |       |      |           |        |
+   | id | type                            | title | author | pub_date | venue | volume | issue | page | publisher | editor |
+   | -- | ------------------------------- | ----- | ------ | -------- | ----- | ------ | ----- | ---- | --------- | ------ |
+   |    | book                            | M     | O      | M        |       |        |       |      |           | O      |
+   |    | dataset (or data file)          | M     | O      | M        |       |        |       |      |           | O      |
+   |    | dissertation                    | M     | O      | M        |       |        |       |      |           | O      |
+   |    | edited book                     | M     | O      | M        |       |        |       |      |           | O      |
+   |    | journal article                 | M     | O      | M        |       |        |       |      |           | O      |
+   |    | monograph                       | M     | O      | M        |       |        |       |      |           | O      |
+   |    | other                           | M     | O      | M        |       |        |       |      |           | O      |
+   |    | peer review                     | M     | O      | M        |       |        |       |      |           | O      |
+   |    | posted content (or web content) | M     | O      | M        |       |        |       |      |           | O      |
+   |    | proceedings article             | M     | O      | M        |       |        |       |      |           | O      |
+   |    | report                          | M     | O      | M        |       |        |       |      |           | O      |
+   |    | reference book                  | M     | O      | M        |       |        |       |      |           | O      |
+   |    | book chapter                    | M     |        |          | M     |        |       |      |           |        |
+   |    | book part                       | M     |        |          | M     |        |       |      |           |        |
+   |    | book section                    | M     |        |          | M     |        |       |      |           |        |
+   |    | book track                      | M     |        |          | M     |        |       |      |           |        |
+   |    | component                       | M     |        |          | M     |        |       |      |           |        |
+   |    | reference entry                 | M     |        |          | M     |        |       |      |           |        |
+   |    | book series                     | M     |        |          |       |        |       |      |           |        |
+   |    | book set                        | M     |        |          |       |        |       |      |           |        |
+   |    | journal                         | M     |        |          |       |        |       |      |           |        |
+   |    | proceedings                     | M     |        |          |       |        |       |      |           |        |
+   |    | proceedings series              | M     |        |          |       |        |       |      |           |        |
+   |    | report series                   | M     |        |          |       |        |       |      |           |        |
+   |    | standard                        | M     |        |          |       |        |       |      |           |        |
+   |    | standard series                 | M     |        |          |       |        |       |      |           |        |
+   |    | journal issue                   | O     |        |          | M     |        | O     |      |           |        |
+   |    | journal volume                  | O     |        |          | M     | O      |       |      |           |        |
 
-   * Ho implementato queste regole nel metodo [is\_a\_valid\_row](https://github.com/opencitations/meta/blob/8e50632d2dac72a4b39df18a39809873f035fa9a/scripts/curator.py#L1076). Se una riga risulta invalida viene scartata a monte dal Curator. Vengono eliminate anche le **righe vuote**.
-     * [is\_a\_valid\_row](https://github.com/opencitations/meta/blob/8e50632d2dac72a4b39df18a39809873f035fa9a/scripts/curator.py#L1076) è stato testato e documentato.
+   * Ho implementato queste regole nel metodo [is_a_valid_row](https://github.com/opencitations/meta/blob/8e50632d2dac72a4b39df18a39809873f035fa9a/scripts/curator.py#L1076). Se una riga risulta invalida viene scartata a monte dal Curator. Vengono eliminate anche le **righe vuote**.
+     * [is_a_valid_row](https://github.com/opencitations/meta/blob/8e50632d2dac72a4b39df18a39809873f035fa9a/scripts/curator.py#L1076) è stato testato e documentato.
 3. Su suggerimento di Ivan, il tipo della venue viene validato sulla base dello schema dell’identificativo.
    * Questo comportamento ha rotto un gran numero di test preesistenti. Correggerli è equivalso a testare il nuovo sistema di validazione.
 4. Il file di **cache** viene ora **cancellato** al termine del processo, per tre motivi:

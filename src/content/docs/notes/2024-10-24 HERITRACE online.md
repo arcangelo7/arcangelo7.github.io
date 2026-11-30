@@ -41,14 +41,14 @@ editUrl: false
 * related entities histories funziona anche sullo stato corrente dei dati
 * Test github: python-version: \["3.8", "3.9", "3.10", "3.11", "3.13"]
 
-### rdflib\_ocdm e oc\_ocdm
+### rdflib_ocdm e oc_ocdm
 
 * Datatype sempre e comunque. Se non c’è è XSD.string
   * Anche Meta aggiunge sempre XSD.string se non c’è datatype. Il match sui valori letterali degli id avviene sia con che senza datatype per sicurezza
 * test su github su virtuoso
   * python-version: \["3.7", "3.8", "3.9", "3.10", "3.11", "3.12", "3.13"]
 
-### oc\_ds\_converter
+### oc_ds_converter
 
 * flushall → flushdb
 * github actions mette su redis per far passare i test su github
@@ -58,10 +58,10 @@ editUrl: false
 * metodo exists di URLManager
   * Oltre a provare http e https prova anche www e non [www](http://www). Tipo [https://www.nih.gov/](https://www.nih.gov/) esiste [https://nih.gov/](https://www.nih.gov/) no
 * Metodo normalise di RORManager
-  * Prima: ror\_id\_string = sub("\0+", "", sub("(https\://)?ror\\.org/", "", sub('\s+', "", unquote(ror\_id\_string))))
-  * Dopo: ror\_id\_string = sub(r"\0+", "", sub(r"^(https\*\*?**://)?**([www.)\*\*?(ror.org/](http://www.\)**?\(ror.org/))?", "", sub(r'\s+', "", unquote(ror\_id\_string))))
+  * Prima: ror_id_string = sub("\0+", "", sub("(https\://)?ror\\.org/", "", sub('\s+', "", unquote(ror_id_string))))
+  * Dopo: ror_id_string = sub(r"\0+", "", sub(r"^(https\*\*?**://)?**([www.)\*\*?(ror.org/](http://www.\)**?\(ror.org/))?", "", sub(r'\s+', "", unquote(ror_id_string))))
   * Il ROR identifier è corretto solo senza il protocollo e il nome di dominio, come per gli ORCID
-* self.exists(identifier) and self.syntax\_ok(identifier) → self.syntax\_ok(identifier) and self.exists(identifier)
+* self.exists(identifier) and self.syntax_ok(identifier) → self.syntax_ok(identifier) and self.exists(identifier)
   * Il controllo sulla sintassi è veloce, se non passa Python risolve a False senza controllare il exists che invece è lento
 
 ### RML

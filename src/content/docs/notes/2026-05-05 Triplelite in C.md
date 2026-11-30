@@ -86,16 +86,16 @@ iterator that walks the SPO index.</p>
 deep-copy for RDFTerm, and corresponding free functions for all
 data structures.</p></div><div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85em;"><span style="font-family: monospace; color: #1a7f37; font-weight: 600;">+904</span><span style="font-family: monospace; color: #cf222e; font-weight: 600;">-151</span><a href="https://github.com/opencitations/triplelite/commit/606d2d4383a7f9a629a892496e0f01d2b2996239" style="color: #0969da; text-decoration: none; font-weight: 500;">606d2d4</a></div></div>
 
-| Operazione         | Python           | C                | Rapporto           |
-| ------------------ | ---------------- | ---------------- | ------------------ |
-| add\_many          | 1.05M triple/s   | 19.8K triple/s   | C 53× piu lento    |
-| add\_single        | 991K triple/s    | 17.9K triple/s   | C 55× piu lento    |
-| predicate\_objects | 1.14 μs/chiamata | 819 μs/chiamata  | C 719× piu lento   |
-| subjects           | 0.75 μs/chiamata | 156 μs/chiamata  | C 209× piu lento   |
-| objects            | 0.78 μs/chiamata | 990 μs/chiamata  | C 1.269× piu lento |
-| has\_subject       | 0.14 μs/chiamata | 71.5 μs/chiamata | C 502× piu lento   |
-| contains           | 0.50 μs/chiamata | 143 μs/chiamata  | C 286× piu lento   |
-| full\_scan         | 4.56M triple/s   | 2.05M triple/s   | C 2.2× piu lento   |
+| Operazione        | Python           | C                | Rapporto           |
+| ----------------- | ---------------- | ---------------- | ------------------ |
+| add_many          | 1.05M triple/s   | 19.8K triple/s   | C 53× piu lento    |
+| add_single        | 991K triple/s    | 17.9K triple/s   | C 55× piu lento    |
+| predicate_objects | 1.14 μs/chiamata | 819 μs/chiamata  | C 719× piu lento   |
+| subjects          | 0.75 μs/chiamata | 156 μs/chiamata  | C 209× piu lento   |
+| objects           | 0.78 μs/chiamata | 990 μs/chiamata  | C 1.269× piu lento |
+| has_subject       | 0.14 μs/chiamata | 71.5 μs/chiamata | C 502× piu lento   |
+| contains          | 0.50 μs/chiamata | 143 μs/chiamata  | C 286× piu lento   |
+| full_scan         | 4.56M triple/s   | 2.05M triple/s   | C 2.2× piu lento   |
 
 | Python            | C                 | Rapporto       |
 | ----------------- | ----------------- | -------------- |
@@ -105,17 +105,17 @@ data structures.</p></div><div style="display: flex; justify-content: space-betw
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><div><strong style="display: block; color: #1f2328;">arcangelo7</strong><span style="font-size: 0.85em; color: #656d76;">May 3, 2026</span><span style="font-size: 0.85em; color: #656d76;"> &middot; </span><a href="https://github.com/opencitations/triplelite" style="font-size: 0.85em; color: #0969da; text-decoration: none;">opencitations/triplelite</a></div></div><div style="margin: 12px 0; color: #1f2328;"><p>perf: replace chained hash tables with open-addressing</p></div><div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85em;"><span style="font-family: monospace; color: #1a7f37; font-weight: 600;">+708</span><span style="font-family: monospace; color: #cf222e; font-weight: 600;">-819</span><a href="https://github.com/opencitations/triplelite/commit/b0bc371004598daf618581208ea27111c74e140f" style="color: #0969da; text-decoration: none; font-weight: 500;">b0bc371</a></div></div>
 
-| Operazione         | Python           | C                | Rapporto          |
-| ------------------ | ---------------- | ---------------- | ----------------- |
-| add\_many          | 1.07M triple/s   | 2.16M triple/s   | C 2.0× più veloce |
-| add\_single        | 1.00M triple/s   | 1.24M triple/s   | C 1.2× più veloce |
-| predicate\_objects | 1.38 μs/chiamata | 2.13 μs/chiamata | C 0.7×            |
-| subjects           | 0.76 μs/chiamata | 0.80 μs/chiamata | C 0.9×            |
-| objects            | 0.79 μs/chiamata | 1.01 μs/chiamata | C 0.8×            |
-| has\_subject       | 0.14 μs/chiamata | 0.14 μs/chiamata | C 1.0×            |
-| contains           | 0.42 μs/chiamata | 0.52 μs/chiamata | C 0.8×            |
-| subgraph           | 1.58 μs/chiamata | 3.80 μs/chiamata | C 0.4×            |
-| full\_scan         | 5.68M triple/s   | 2.47M triple/s   | C 0.4×            |
+| Operazione        | Python           | C                | Rapporto          |
+| ----------------- | ---------------- | ---------------- | ----------------- |
+| add_many          | 1.07M triple/s   | 2.16M triple/s   | C 2.0× più veloce |
+| add_single        | 1.00M triple/s   | 1.24M triple/s   | C 1.2× più veloce |
+| predicate_objects | 1.38 μs/chiamata | 2.13 μs/chiamata | C 0.7×            |
+| subjects          | 0.76 μs/chiamata | 0.80 μs/chiamata | C 0.9×            |
+| objects           | 0.79 μs/chiamata | 1.01 μs/chiamata | C 0.8×            |
+| has_subject       | 0.14 μs/chiamata | 0.14 μs/chiamata | C 1.0×            |
+| contains          | 0.42 μs/chiamata | 0.52 μs/chiamata | C 0.8×            |
+| subgraph          | 1.58 μs/chiamata | 3.80 μs/chiamata | C 0.4×            |
+| full_scan         | 5.68M triple/s   | 2.47M triple/s   | C 0.4×            |
 
 | Python            | C                 | Rapporto       |
 | ----------------- | ----------------- | -------------- |

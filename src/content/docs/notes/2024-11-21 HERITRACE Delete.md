@@ -8,7 +8,7 @@ editUrl: false
 ### Meta
 
 * Cache per entità già importate nel processo di merge. Testato.  Non è bastato.
-* Aggiungi un sistema di importazione in batch al Reader di oc\_ocdm. Testato. Apparentemente questo ha risolto il problema.
+* Aggiungi un sistema di importazione in batch al Reader di oc_ocdm. Testato. Apparentemente questo ha risolto il problema.
 * Ho creato nuovi test più completi per la procedura di test prima di apportare le modifiche, per essere certo che le modifiche non rompessero niente.
 * Mi sono accorto che in nessun caso il processo si occupa di eliminare gli orfani. Per esempio, gli ar rimangono. Andranno cancellati a
 

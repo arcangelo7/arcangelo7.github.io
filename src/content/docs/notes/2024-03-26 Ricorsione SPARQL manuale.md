@@ -5,13 +5,13 @@ editUrl: false
 
 ## La Novitade
 
-**oc\_ocdm**
+**oc_ocdm**
 
-process\_id nella composizione del percorso dei file
+process_id nella composizione del percorso dei file
 
 **Meta**
 
-* merge\_rdf\_files
+* merge_rdf_files
 
 * Ho aggiunto la barra di caricamento
 
@@ -45,7 +45,7 @@ process\_id nella composizione del percorso dei file
   * Ricorsione manuale. Ottimo
   * SELECT. Ottimo
 
-    [oc\_meta/oc\_meta/lib/finder.py at 5290c8220eff6e9f9f2c85b1ad0e9846ec1891fa · opencitations/oc\_meta](https://github.com/opencitations/oc_meta/blob/5290c8220eff6e9f9f2c85b1ad0e9846ec1891fa/oc_meta/lib/finder.py#L686)
+    [oc_meta/oc_meta/lib/finder.py at 5290c8220eff6e9f9f2c85b1ad0e9846ec1891fa · opencitations/oc_meta](https://github.com/opencitations/oc_meta/blob/5290c8220eff6e9f9f2c85b1ad0e9846ec1891fa/oc_meta/lib/finder.py#L686)
 
 * Ora Meta gestisce anche sequenze di publisher senza nome, con solo id
 

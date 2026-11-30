@@ -22,7 +22,7 @@ editUrl: false
       * Multiple relazioni per l'ultimo snapshot dell'entità sopravvissuta (snapshot di merge), pari al numero di entità fuse più uno.
     * Controllo che lo snapshot di merge sia derivato dal suo snapshot precedente e dagli ultimi snapshot di tutte le entità fuse.
     * Verifica che l'ultimo snapshot di un'entità cancellata sia invalidato.
-    * Controllo della correttezza dell'URI dello snapshot, che deve seguire il formato: nome\_entità/prov/se/numero\_snapshot.
+    * Controllo della correttezza dell'URI dello snapshot, che deve seguire il formato: nome_entità/prov/se/numero_snapshot.
 * Ci sono una manciata di blocchi di risorse interconnesse da fondere che contengono un gran numero di risorse e portano a un’esaurimento della memoria RAM e quindi alla terminazione improvvisa di database o redis, causando risultati inconsistenti in alcune fusioni. Soluzione: nella fusione in parallelo con più di 4 workers ignorare i file che contengono più di 10000 risorse.
   * Smaltisco il grosso con 60 workers
   * Processo i blocchi da più di 10000 risorse (390 file) con 4 processi
@@ -148,7 +148,7 @@ editUrl: false
   * Valore data assegnato solo agli input che corrispondono alla lunghezza della data (data-date-type="year" {% raw %}`{% if triple[2]|length == 4 %}value="{{ triple[2] }}"{% endif %}`{% endraw %})
     * Se cambio formato il valore viene inferito
 
-* Prestazioni: @lru\_cache(maxsize=None) sulle query sulle shacl
+* Prestazioni: @lru_cache(maxsize=None) sulle query sulle shacl
 
 * shouldBeDisplayed a livello di classe. Posso comunque modificare le entità con shouldBeDisplayed a false.
 

@@ -136,7 +136,7 @@ La conferenza si svolgerà a Dubrovnik, Croatia tra il 10 e l'11 maggio ([https:
   	sparql_in_description: true
   ```
 
-  call, tra l'altro, viene già mappato nel campo example di OpenAPI. sparql\_in\_description invece è inventato ed è un mistero. Io toglierei tutto questo blocco.
+  call, tra l'altro, viene già mappato nel campo example di OpenAPI. sparql_in_description invece è inventato ed è un mistero. Io toglierei tutto questo blocco.
 * Per <span class="sl-obs-tag">#method</span> il default su POST è sbagliato, secondo me. È un hack e non sempre funziona. Ad esempio, Qlever non permette i SELECT con POST.
 * Al momento gli unici formati supportati nativamente sono CSV e JSON. XML può essere aggiunto come formato custom grazie alle modifiche di Sergei. Ma XML non è un formato custom, è un formato standard, dovrebbe essere gestito di default, no?
 
@@ -156,7 +156,7 @@ Io lo farei così
 [...]
 ```
 
-La riga nuova è <span class="sl-obs-tag">#custom_params</span>. Segue lo stesso pattern di <span class="sl-obs-tag">#format</span>: nome,funzione\_handler,descrizione separati da ; se ce ne sono più di uno. Il contro è che questo filter andrebbe a sovrascrivere il filter standard di RAMOSE, ma quello è inevitabile, non vedo un modo sensato per usare la stessa parola per fare due cose diverse.
+La riga nuova è <span class="sl-obs-tag">#custom_params</span>. Segue lo stesso pattern di <span class="sl-obs-tag">#format</span>: nome,funzione_handler,descrizione separati da ; se ce ne sono più di uno. Il contro è che questo filter andrebbe a sovrascrivere il filter standard di RAMOSE, ma quello è inevitabile, non vedo un modo sensato per usare la stessa parola per fare due cose diverse.
 
 Insisto sul fatto che il formato HF sia difficile da leggere e che utilizzare la libreria YAML di Python annullerebbe il problema di parsing di file YAML, che non andrebbero parsati a mano. Tra l'altro, YAML è già una dipendenza di RAMOSE, dato che produciamo lo YAML di OpenAPI. Da questo punto di vista si potrebbe utilizzare direttamente il linguaggio di OpenAPI per produrre API REST su SPARQL Endpoint, eliminando completamente il formato HF. Questo avrebbe il vantaggio di estendere la semantica di un linguaggio ben noto, di uno standard, un po' come abbiamo fatto per SHACL in HERITRACE, senza la necessità che uno impari da zero un nuovo formato.
 
@@ -169,7 +169,7 @@ Nella pratica quotidiana di uno sviluppatore si utilizza un editor che evidenzia
 @@values ?var:alias  → dichiara un alias per un'iterazione @@foreach
 
 Schema generale:
-@@direttiva \<arg\_obbligatori...> \[modificatore | chiave valore]...
+@@direttiva \<arg_obbligatori...> \[modificatore | chiave valore]...
 
 @@with index
 @@join ?doi ?id left
@@ -192,9 +192,9 @@ Bisogna rendere tutto chiave-valore
 
 @@join ?doi type left anziché @@join ?doi left
 
-@@direttiva \<arg\_obbligatori...> \[chiave valore]
+@@direttiva \<arg_obbligatori...> \[chiave valore]
 
-### oc\_ocdm
+### oc_ocdm
 
 sostituirei Dataset con questo
 

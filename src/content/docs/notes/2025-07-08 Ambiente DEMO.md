@@ -12,8 +12,8 @@ editUrl: false
   * Se chiedessi agli utenti di autenticarsi tramite ORCID, dovrei far firmare loro delle liberatorie per la privacy, cosa che mi sembra altamente complessa e che dal mio punto di vista non comporta alcun vantaggio e alcuna utilità per il test.
 * Non serve un questionario iniziale. Sei tecnico se conosci shacl, sei end user se sai cos'è una risorsa bibliografica, fine.
 * Test rivisti
-  * [https://github.com/opencitations/heritrace/blob/main/user\_testing/01\_end\_user\_testing.md](https://github.com/opencitations/heritrace/blob/main/user_testing/01_end_user_testing.md)
-  * [https://github.com/opencitations/heritrace/blob/main/user\_testing/02\_technician\_testing.md](https://github.com/opencitations/heritrace/blob/main/user_testing/02_technician_testing.md)
+  * [https://github.com/opencitations/heritrace/blob/main/user_testing/01_end_user_testing.md](https://github.com/opencitations/heritrace/blob/main/user_testing/01_end_user_testing.md)
+  * [https://github.com/opencitations/heritrace/blob/main/user_testing/02_technician_testing.md](https://github.com/opencitations/heritrace/blob/main/user_testing/02_technician_testing.md)
 
 ### Bugfix
 

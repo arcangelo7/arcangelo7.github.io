@@ -28,7 +28,7 @@ editUrl: false
     * In passato avevo risolto il problema usando un triplestore vuoto alla prima run di ogni query e un triplestore con tutta la cache in quelle successive, ma ho preferito risolvere il problema alla radice anziché perdere tempo a propagare questo trucchetto.
 * Novità relative a Meta:
   * Risolto un bug nella preparazione al multi-processing per cui le venue non venivano caricate sul triplestore con tutti gli id presenti in tutto il dump. Di conseguenza, era possibile che alcune venue sollevassero conflitti (più risorse con lo stesso id). Non era un bug grave, dato che le risorse conflittuali si possono agilmente fondere, ma era una sbavatura che ho preferito eliminare.
-  * Sto monitorando Meta, in particolare per quanto riguarda errori ed entità conflittuali nei log. Finora, oc\_meta ha processato 3000/66,000 file senza errori e senza generare conflitti.
+  * Sto monitorando Meta, in particolare per quanto riguarda errori ed entità conflittuali nei log. Finora, oc_meta ha processato 3000/66,000 file senza errori e senza generare conflitti.
 
 ## Domande
 

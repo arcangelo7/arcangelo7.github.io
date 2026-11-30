@@ -97,7 +97,7 @@ editUrl: false
 * risolto questo problema mi sono accorto che non si riesce ad aprire neanche il catalogo per ovvi motivi
   * Le classi vengono precaricate all'inizio o da SHACL se c'è o dalle regole di visualizzazione se non c'è SHACL è in ultima istanza dal database. Per ogni classe viene applicato un limite configurabile. Se quel limite viene superato nel catalogo viene mostrato limite+.Il default è 10,000
     ![attachments/726516b82d644a079a51329909d3984d.png](../../../assets/notes/attachments/726516b82d644a079a51329909d3984d.png)
-* Aggiunti anche CATALOGUE\_DEFAULT\_PER\_PAGE=5 e CATALOGUE\_ALLOWED\_PER\_PAGE=5,10,20
+* Aggiunti anche CATALOGUE_DEFAULT_PER_PAGE=5 e CATALOGUE_ALLOWED_PER_PAGE=5,10,20
 * Ho rimosso l'ordinamento di default per soggetto. Se l'utente non specifica alcun criterio di ordinamento nelle regole di visualizzazione, non viene applicato alcun criterio di ordinamento, perché l'ordinamento è pesantissimo in presenza di un gran numero di risorse per classe.
 
 ## Altro

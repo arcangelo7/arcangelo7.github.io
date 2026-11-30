@@ -34,7 +34,7 @@ editUrl: false
 
 * Sto cominciando a realizzare la famosa guida sull'integrazione continua direttamente nel progetto di Heritrace, così che costituisca un esempio concreto. Ci vorrà sicuramente una guida separata che spieghi le cose fin dalle fondamenta, ma è un modo per cominciare facendo una cosa utile nell'immediato.
   * [https://github.com/opencitations/heritrace/blob/main/tests/README.md](https://github.com/opencitations/heritrace/blob/main/tests/README.md)
-  * [https://github.com/opencitations/heritrace/blob/main/.github/CI\_CD\_SETUP.md](https://github.com/opencitations/heritrace/blob/main/.github/CI_CD_SETUP.md)
+  * [https://github.com/opencitations/heritrace/blob/main/.github/CI_CD_SETUP.md](https://github.com/opencitations/heritrace/blob/main/.github/CI_CD_SETUP.md)
 
 * Mi sono accorto che sto usando Flask 2.3.3, mentre l'ultima versione è Flask 3.1.0. Lo devo aggiornare dopo aver scritto i test per essere sicuro che funzioni ancora tutto.
   * Roba figa che mi interessa: route asincrone, ovvero operazioni di I/O non bloccanti

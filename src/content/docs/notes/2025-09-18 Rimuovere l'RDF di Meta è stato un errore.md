@@ -34,7 +34,7 @@ editUrl: false
   * Meccanismi di streaming e chunk per non sovraccaricare la memoria
   * Purtroppo non è stato possibile ottenere il risultato desiderato con questo metodo.
 * Script per scaricare tutto il contenuto del database dei dati e della provenance utilizzando la funzione di download veloce di Virtuoso e successivamente la costruzione dei dump in RDF secondo la struttura di cartelle e sottocartelle di OpenCitations Meta.
-  * Per il corretto funzionamento dello script di download è essenziale che i parametri SQL\_QUERY\_TIMEOUT e SQL\_TXN\_TIMEOUT siano impostati a zero.
+  * Per il corretto funzionamento dello script di download è essenziale che i parametri SQL_QUERY_TIMEOUT e SQL_TXN_TIMEOUT siano impostati a zero.
   * Ho quindi aggiornato il launcher delle virtuose utilities per settare questi due parametri a zero fin dall'inizio in maniera obbligatoria.
 
 ## Quagga

@@ -39,7 +39,7 @@ editUrl: false
   * 753,336 br
   * 248,864 ra
 
-* Ho modificato il software che trova e salva in un csv le entità da fondere in modo che nel CSV ci siano due colonne: **surviving\_entity**, **merged\_entities**
+* Ho modificato il software che trova e salva in un csv le entità da fondere in modo che nel CSV ci siano due colonne: **surviving_entity**, **merged_entities**
 
   ```csv
   surviving_entity,merged_entities

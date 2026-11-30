@@ -37,7 +37,7 @@ editUrl: false
     * Not discriminatory, all journals (200k journals / 50k journals, 25k actively indexed / Crossref 90k)
     * Open
   * But M. think that the task is too big, OpenAlex is not enough.
-* Repo for improving OpenAlex data: almagabo/openalex\_qa
+* Repo for improving OpenAlex data: almagabo/openalex_qa
 * Proposal: creating a small subset of journals curated very well and then expanding the curation.
 * Analisi su quante riviste in Scopus sono in Crossref. If you add PubMed it’s 97%. With Crossref + PubMed we can match Scopus.
 * Issues:

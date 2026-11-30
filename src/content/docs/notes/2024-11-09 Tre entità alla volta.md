@@ -157,9 +157,9 @@ editUrl: false
 ### RML
 
 * Test con Morph-KGC e PostgreSQL
-  * infer\_sql\_datatypes: yes
+  * infer_sql_datatypes: yes
 * Environment
-  * morph\_kgc==2.8.0 (2024-09-09) vs 1.3.5 (2021-10-13)
+  * morph_kgc==2.8.0 (2024-09-09) vs 1.3.5 (2021-10-13)
   * PostgreSQL 13 vs ?
 
 | Nome del Test | Passato | Motivo del Fallimento                                                                              | **R2RML Implementation Report** |

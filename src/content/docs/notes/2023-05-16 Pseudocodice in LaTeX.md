@@ -42,7 +42,7 @@ editUrl: false
 
 **altro**
 
-* Tutto il software per estrarre metadati da Crossref, PubMed, JaLC, mEDRA e DataCite e tutto il software precedentemente in oc\_idmanager si trova adesso in un nuovo repo, oc\_ds\_converter, in modo tale che non ci siano importazioni circolari e l’aggiornamento del pacchetto sia immediato.
+* Tutto il software per estrarre metadati da Crossref, PubMed, JaLC, mEDRA e DataCite e tutto il software precedentemente in oc_idmanager si trova adesso in un nuovo repo, oc_ds_converter, in modo tale che non ci siano importazioni circolari e l’aggiornamento del pacchetto sia immediato.
 
   [attachments/2af6af0c537848f6a3a4cdad23c92480.pdf](/notes/attachments/2af6af0c537848f6a3a4cdad23c92480.pdf)
 

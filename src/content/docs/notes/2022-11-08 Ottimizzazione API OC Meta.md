@@ -23,9 +23,9 @@ editUrl: false
 * Capitolo sulla **metodologia**
   * Ho descritto l’intero comportamento del **Curator**
 
-### oc\_idmanager
+### oc_idmanager
 
-* Riflettendo su dove implementare **l’estrazione** di **metadati** da tutti le agenzie di registrazione dei DOI, mi sono ricordato che Arianna stava già facendo una cosa simile in **oc\_idmanager**.
+* Riflettendo su dove implementare **l’estrazione** di **metadati** da tutti le agenzie di registrazione dei DOI, mi sono ricordato che Arianna stava già facendo una cosa simile in **oc_idmanager**.
   * Ho introdotto una nuova classe MetadataManager, [chiamata da DOIManager](https://github.com/opencitations/identifier_manager/blob/34c78412fa69c4f36fcdc7174f001aaeb3089929/oc_idmanager/doi.py#L161).
   * Il parametro `allow_extra_api` di `extra_info` accetta un nuovo valore, “unknown”. Se specificato, viene prima eseguita una chiamata a “[https://doi.org/ra/](https://doi.org/ra/)” per scoprire qual è l’agenzia che ha registrato il DOI e poi vengono recuperati i metadati.
   * Ho portato la coverage dal 48% al **65%**

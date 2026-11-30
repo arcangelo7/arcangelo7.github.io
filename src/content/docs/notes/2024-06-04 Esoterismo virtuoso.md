@@ -75,4 +75,4 @@ $ISQL_PATH 127.0.0.1:1111 $DBA_USER $DBA_PASSWORD exec="scheduler_interval(M);" 
 echo "Caricamento bulk RDF completato: $(date)" >> $LOG_FILE
 ```
 
-* Problemi col parallelismo. Virtuoso si blocca. Aggiunti 3 tentativi per l’upload a oc\_ocdm
+* Problemi col parallelismo. Virtuoso si blocca. Aggiunti 3 tentativi per l’upload a oc_ocdm

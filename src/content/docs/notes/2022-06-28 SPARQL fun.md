@@ -145,8 +145,8 @@ editUrl: false
 
     </aside>
 
-* Ho applicato i suggerimenti di **Arianna** circa l’ex coci\_process:
-  * Ora si chiama **get\_ids\_from\_citations**
+* Ho applicato i suggerimenti di **Arianna** circa l’ex coci_process:
+  * Ora si chiama **get_ids_from_citations**
   * La **documentazione** è più **esplicita** sui **formati accettati** (CSV o ZIP). Se non viene trovato nessuno dei due formati, viene sollevata un’eccezione con **messaggio esplicativo**: “I did not find CSV or ZIP files in the given directory”
   * Gli id vengono salvati in più file CSV di N righe ciascuno, dove N è personalizzabile e preimpostato a 10,000. In precedenza, tutti gli id venivano salvati in un unico file CSV
   * Mi sono accorto che queste funzioni non erano testate. Aggiungere i **test** ha portato la **coverage** da 80% a **90%.**
@@ -162,7 +162,7 @@ editUrl: false
      1. Sì, per default il publisher e l’autore è sempre associato alla risorsa in considerazione
   3. Se è giusto che sia così, non dovrebbe essere così anche per le risorse di tipo ‘book section’, ‘book track’, ‘component’ e ‘reference entry’?
      1. Se c'è l’autore specificato, allora l’editor si riferisce al contenitore. Se non c'è, però, allora rischia di riferirsi alla risorsa
-* oc\_ocdm tratta le risorse di tipo ‘book section’ come fabio:ExpressionCollection. In che senso la sezione di un libro è una collezione?
+* oc_ocdm tratta le risorse di tipo ‘book section’ come fabio:ExpressionCollection. In che senso la sezione di un libro è una collezione?
 * Le callback di `multiprocessing` vengono eseguite dal processo principale, credo, quindi sono bloccanti, giusto? È possibile che due callback vengano eseguite contemporaneamente?
 
 ### Domande su Ramose

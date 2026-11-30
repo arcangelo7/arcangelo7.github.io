@@ -7,7 +7,7 @@ editUrl: false
 
 ## OpenCitations QC
 
-* Se cerco un DOI con un'operazione che si aspetterebbe un ORCID ricevo: No API operation found at URL '/v1/author/orcid:10.1162/qss\_a\_00292'. Questo messaggio di errore è fuorviante. L'operazione esiste, è il valore a essere sbagliato. Ad esempio, [https://api.opencitations.net/meta/v1/author/orcid:10.1162/qss\_a\_00292](https://api.opencitations.net/meta/v1/author/orcid:10.1162/qss_a_00292).
+* Se cerco un DOI con un'operazione che si aspetterebbe un ORCID ricevo: No API operation found at URL '/v1/author/orcid:10.1162/qss_a_00292'. Questo messaggio di errore è fuorviante. L'operazione esiste, è il valore a essere sbagliato. Ad esempio, [https://api.opencitations.net/meta/v1/author/orcid:10.1162/qss_a_00292](https://api.opencitations.net/meta/v1/author/orcid:10.1162/qss_a_00292).
   * Idem se cerco stringa vuota: [https://api.opencitations.net/meta/v1/author/](https://api.opencitations.net/meta/v1/author/)
 * Ho notato che l'operazione di concatenzazione \_\_ esiste solo per le br e non per le ra. È voluto?
 

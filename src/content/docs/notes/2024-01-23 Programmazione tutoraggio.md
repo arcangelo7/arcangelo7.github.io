@@ -13,9 +13,9 @@ editUrl: false
   * Despite these areas for improvement, the paper's innovative approach to addressing the challenges of software documentation and its practical implications for the Digital Humanities field make it a valuable contribution. The insights provided have the potential to inspire similar initiatives in other projects. Therefore, I **recommend the acceptance** of this submission, as it offers clear contributions to the field, practical relevance, and a model for effective user-generated documentation in open-source software.
   * 76/100
 
-**oc\_ocdm**
+**oc_ocdm**
 
-* Ora oc\_ocdm invalida l’ultimo snapshot in caso di cancellazione. Il tempo di invalidazione è lo stesso di generazione.
+* Ora oc_ocdm invalida l’ultimo snapshot in caso di cancellazione. Il tempo di invalidazione è lo stesso di generazione.
 * Ho aggiunto tali triple agli snapshot di cancellazione già esistenti nei dati.
 
 **AIUCD2024**

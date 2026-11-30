@@ -22,7 +22,7 @@ ramose.skgif_addon.virtuoso, ramose.skgif_addon.qlever, ecc.</p></div><div style
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><img src="https://avatars.githubusercontent.com/u/42008604?v=4" style="width: 32px; height: 32px; border-radius: 50%;" alt="arcangelo7" /><div><strong style="display: block; color: #1f2328;">arcangelo7</strong><span style="font-size: 0.85em; color: #656d76;">Jun 15, 2026</span><span style="font-size: 0.85em; color: #656d76;"> &middot; </span><a href="https://github.com/opencitations/ramose" style="font-size: 0.85em; color: #0969da; text-decoration: none;">opencitations/ramose</a></div></div><div style="margin: 12px 0; color: #1f2328;"><p>fix(skg-if): emit single_entity meta for single-entity lookups [release]</p></div><div style="display: flex; justify-content: flex-end; align-items: center; font-size: 0.85em;"><a href="https://github.com/opencitations/ramose/commit/be00bb511cb5f4e6af499329a7852f4dbe2fbd3e" style="color: #0969da; text-decoration: none; font-weight: 500;">be00bb5</a></div></div>
 
-La nuova BBuusta di metadati per products/{local\_identifier}
+La nuova BBuusta di metadati per products/{local_identifier}
 
 ```json
   "meta": {
@@ -73,7 +73,7 @@ La nuova BBuusta di metadati per products/{local\_identifier}
   }
 ```
 
-Io ho implementato e local\_identifier e "entity\_type": "single\_entity", che sono obbligatori. api\_items lo metto?
+Io ho implementato e local_identifier e "entity_type": "single_entity", che sono obbligatori. api_items lo metto?
 
 #### Parametri custom con logica dichiarativa
 

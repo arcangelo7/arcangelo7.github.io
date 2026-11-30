@@ -146,7 +146,7 @@ editUrl: false
   Percentuale completata: 73.10%
   ```
 
-* Ho trovato un bug bruttino nella funzione di merge di oc\_ocdm
+* Ho trovato un bug bruttino nella funzione di merge di oc_ocdm
 
   ```python
   def merge(self, other: GraphEntity, prefer_self: bool = False) -> None:
@@ -175,7 +175,7 @@ editUrl: false
 
   Quando Virtuoso crasha fa un istantanea della RAM e la salva nel file core. Da lì è poi in grado di recuperare l’integrità.
 
-* [https://github.com/opencitations/oc\_meta/issues/36](https://github.com/opencitations/oc_meta/issues/36)
+* [https://github.com/opencitations/oc_meta/issues/36](https://github.com/opencitations/oc_meta/issues/36)
 
 ### HERITRACE
 
@@ -204,7 +204,7 @@ editUrl: false
     * Se l’utente specifica un endpoint su [localhost](http://localhost), esso viene automaticamente interpretato come host.docker.internal, ovvero localhost dell’host e non del docker. Ovviamente anche specificare 127.0.0.1 o 0.0.0.0 sortisce lo stesso effetto.
   * Semplificata la configurazione della TimeAgnosticLibrary, che richiede un file di configurazione separato. Questo file, se non presente, viene generato automaticamente utilizzando le informazioni dal file di configurazione di HERITRACE, inclusa la conversione tra localhost e host esterno per Docker.
 
-### oc\_ocdm
+### oc_ocdm
 
 * Marcatore esplicito per entità ripristinate. Va indicato a manina.
 
@@ -257,7 +257,7 @@ editUrl: false
               modified_entities.add(cur_subj.res)
   ```
 
-  Stessa cosa in rdflib\_ocdm
+  Stessa cosa in rdflib_ocdm
 
 ### time-agnostic-library
 

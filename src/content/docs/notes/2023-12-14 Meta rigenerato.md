@@ -26,11 +26,11 @@ editUrl: false
   * Il bug era dovuto alla cattiva gestione di grafi multipli nello stesso file, che causava sovrapposizioni e perdita di triple.
   * C’era un altro bug dovuto al fatto che, in caso di file zippati, l’esistenza del file veniva verificata con l’estensione json anziché zip
   * Ora: 4,257,815,286 (4,361 triple in meno del triplestore)
-* Ho realizzato uno script che genera gli info\_dir a partire dai file RDF. L’esecuzione dura meno di un secondo per quanto riguarda i dati, e 15 minuti per la provenance. Mentre per i dati basta vedere qual è l’entità col valore più alto nella cartella col valore più alto, per la provenance bisogna esplorare tutti i file. Questo avviene in multiprocessing.
-  * Ho esteso il FileSystemCounterHandler di oc\_ocdm con
-    * set\_counters
-    * set\_numbers
-    * Sono come set\_counter e set\_number ma permettono di salvare più informazioni contemporaneamente su un file. Utile per salvare in un colpo solo tutta la provenance relativa a una certa entità per un certo supplier\_prefix.
+* Ho realizzato uno script che genera gli info_dir a partire dai file RDF. L’esecuzione dura meno di un secondo per quanto riguarda i dati, e 15 minuti per la provenance. Mentre per i dati basta vedere qual è l’entità col valore più alto nella cartella col valore più alto, per la provenance bisogna esplorare tutti i file. Questo avviene in multiprocessing.
+  * Ho esteso il FileSystemCounterHandler di oc_ocdm con
+    * set_counters
+    * set_numbers
+    * Sono come set_counter e set_number ma permettono di salvare più informazioni contemporaneamente su un file. Utile per salvare in un colpo solo tutta la provenance relativa a una certa entità per un certo supplier_prefix.
 
 **Entità che non vengono fuse**
 

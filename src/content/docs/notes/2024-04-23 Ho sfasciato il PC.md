@@ -5,7 +5,7 @@ editUrl: false
 
 ## La Novitade
 
-**oc\_meta**
+**oc_meta**
 
 ```bash
 Entity Type: ra, Missing 'hadPrimarySource': 33436297/318116386 (10.51%)
@@ -27,4 +27,4 @@ Entity Type: id, Missing 'hadPrimarySource': 17069423/220292361 (7.75%)
 
 ## Domande
 
-* Non ho capito bene perché una parte dei test su oc\_ds\_converter usi pytest e un’altra unittest
+* Non ho capito bene perché una parte dei test su oc_ds_converter usi pytest e un’altra unittest

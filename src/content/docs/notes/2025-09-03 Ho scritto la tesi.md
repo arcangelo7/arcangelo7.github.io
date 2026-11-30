@@ -9,7 +9,7 @@ editUrl: false
 
 ### Analisi dei dati
 
-* [https://github.com/opencitations/heritrace/blob/main/user\_testing/03\_analysis\_framework.md](https://github.com/opencitations/heritrace/blob/main/user_testing/03_analysis_framework.md)
+* [https://github.com/opencitations/heritrace/blob/main/user_testing/03_analysis_framework.md](https://github.com/opencitations/heritrace/blob/main/user_testing/03_analysis_framework.md)
 
 ### Test
 
@@ -29,9 +29,9 @@ editUrl: false
 * Un altro caso di bad mapping sono mappature con solo costanti
 * Un altro caso di bad mapping è quello in cui una certa colonna non venga minimamente menzionata nel mapping e i dati di quella colonna non vengano minimamente menzionati nell'RDF prodotto tramite il mapping. In quel caso io posso anche recuperare dallo schema l'esistenza di quella colonna, però non ho poi modo di ricostruire i dati
 * Miglioramenti query SPARQL di inversione
-  * Nomi variabili parlanti, non semplici numeri impossibili da debuggare. (?1, ?2, ?3) -> (?Name, ?StudentID, ?Name\_2)
+  * Nomi variabili parlanti, non semplici numeri impossibili da debuggare. (?1, ?2, ?3) -> (?Name, ?StudentID, ?Name_2)
   * Più efficienti, non filter bind (bind da solo basta) e no bind vuoti, che tra l'altro causavano errori
-  * No ENCODE\_FOR\_URI, che rende le query più complesse. Ciò che va encodato viene encodato direttamente via Python, tipo stringhe contenenti spazi dentro template. Questo ha permesso una semplificazione enorme del codice, perché è più semplice costruire le query
+  * No ENCODE_FOR_URI, che rende le query più complesse. Ciò che va encodato viene encodato direttamente via Python, tipo stringhe contenenti spazi dentro template. Questo ha permesso una semplificazione enorme del codice, perché è più semplice costruire le query
   * Rimosso OPTIONAL, non ha senso e rende le query più lente.
   * Benchmark con 10000 righe e 150k triple passato da 184 secondi a 6 e ha reso possibile il benchmark con 50k righe e 2 milioni di triple che prima andava in timeout. Quest'ultimo impiega comunque 55s
 

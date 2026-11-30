@@ -11,7 +11,7 @@ editUrl: false
 
 * Il CSV allegato contiene tutte le 427,543 risorse presenti nel dump di Crossref con **issue** direttamente contenuta nella rivista, **senza volume**.
 
-  [files/issues\_in\_journal.csv at main · arcangelo7/files](https://github.com/arcangelo7/files/blob/main/issues_in_journal.csv)
+  [files/issues_in_journal.csv at main · arcangelo7/files](https://github.com/arcangelo7/files/blob/main/issues_in_journal.csv)
 
   Ne riporto qui 10 casuali.
 

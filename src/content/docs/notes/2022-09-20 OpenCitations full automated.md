@@ -62,7 +62,7 @@ editUrl: false
 * Vengono processate solo le issue che presentano l’etichetta “Deposit”. In questo modo, si lascia aperta la possibilità di ricevere issue che non sono dopositi. L’etichetta deposit viene aggiunta subito dopo la ricezione di una issue nel caso in cui il titolo contenga la parola-chiave deposito.
 
 * Ho scritto del codice per **validare** le **issue**. Vengono validati il **titolo** (deposit host id) e la **correttezza sintattica** del **corpo** (presenza del separatore e di CSV validi).
-  * L’identificatore nel titolo viene validato tramite la neonata libreria **oc.identifier\_manager**.
+  * L’identificatore nel titolo viene validato tramite la neonata libreria **oc.identifier_manager**.
   * A seconda della tipologia di errore, vengono generati dei messaggi di risposta alla issue.
   * Il trigger **schedule** è estremamente **inaffidabile**, come spiegato in [questo articolo](https://upptime.js.org/blog/2021/01/22/github-actions-schedule-not-working/) e come ho avuto modo di verificare. Non è raro che le esecuzioni partano in **ritardo** o **saltino** del tutto. Per risolvere, bisogna **triggerare i workflow manualmente via API**.
     * Ho pensato di ovviare al problema usando **crontab**. L’importante è che l’utente responsabile del comando sia autenticato su GitHub. Mi chiedo quanto duri il cookie. Altrimenti ci si può autenticare ogni volta usando un token salvato su file.
@@ -87,8 +87,8 @@ editUrl: false
 
 ## Domande
 
-* Come faccio a consentire l’accesso alle librerie tramite la sintassi oc.nome\_libreria.modulo? Al momento, il primo elemento del percorso è il nome della libreria e non posso avere più librerie con lo stesso nome.
-* Ho bisogno che un amministratore dell’organizzazione OpenCitations su GitHub crei un token di autenticazione con scadenza illimitata e permessi dello scope “repository” (il primo della lista). Dopodiché, questo token dev’essere salvato come segreto nella repository crowdsourcing. È fondamentale che il segreto si chiamo “GH\_TOKEN”.
+* Come faccio a consentire l’accesso alle librerie tramite la sintassi oc.nome_libreria.modulo? Al momento, il primo elemento del percorso è il nome della libreria e non posso avere più librerie con lo stesso nome.
+* Ho bisogno che un amministratore dell’organizzazione OpenCitations su GitHub crei un token di autenticazione con scadenza illimitata e permessi dello scope “repository” (il primo della lista). Dopodiché, questo token dev’essere salvato come segreto nella repository crowdsourcing. È fondamentale che il segreto si chiamo “GH_TOKEN”.
   * Ugualmente occorre un segreto con il token di Zenodo.
 * Chi è l’**autore** dei depositi \*\*\*\*di issue su Zenodo? OpenCitations?
 * Ci sono novità sul concorso da tutor didattico?

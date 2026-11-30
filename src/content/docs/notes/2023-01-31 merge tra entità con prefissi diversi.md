@@ -6,12 +6,12 @@ editUrl: false
 ## Novità
 
 * Ho completato e testato il metodo per fondere due entità su Meta.
-  * Ho verificato che lo Storer di oc\_ocdm aggiorna correttamente i dati e la provenance di entità con supplier prefix diversi
+  * Ho verificato che lo Storer di oc_ocdm aggiorna correttamente i dati e la provenance di entità con supplier prefix diversi
 * Il generatore di CSV fonde due identificatori se hanno uguale schema e valore letterale. Questa funzione è stata testata.
-* Bugfix su oc\_ocdm
-  * Corretto un bug in oc\_ocdm per cui le sringhe importate da Blazegraph avevano il datatype, mentre i valori creati da oc\_ocdm no, per cui veniva generato un delta anche in assenza di cambiamenti.
+* Bugfix su oc_ocdm
+  * Corretto un bug in oc_ocdm per cui le sringhe importate da Blazegraph avevano il datatype, mentre i valori creati da oc_ocdm no, per cui veniva generato un delta anche in assenza di cambiamenti.
 
-  * Ho verificato con un test che, in caso di merge tra due entità A e B con prefissi diversi, veniva aggiornato solo l’info\_file di provenance relativo al prefisso di A, sia per A che per B. Per correggere questo comportamento ho aggiunto una nuova funzione a oc\_ocdm, la quale corregge il percorso dell’info\_dir nel caso in cui contenga un prefisso discordante con il soggetto in considerazione.
+  * Ho verificato con un test che, in caso di merge tra due entità A e B con prefissi diversi, veniva aggiornato solo l’info_file di provenance relativo al prefisso di A, sia per A che per B. Per correggere questo comportamento ho aggiunto una nuova funzione a oc_ocdm, la quale corregge il percorso dell’info_dir nel caso in cui contenga un prefisso discordante con il soggetto in considerazione.
 
     ```python
     def _fix_info_dir(self, prov_subject: URIRef) -> None:
@@ -40,6 +40,6 @@ editUrl: false
       ```
 
     * Classe OCDMProvenance
-      * La query di update viene generata facendo il diff tra il preexisting\_graph e il grafo corrente.
+      * La query di update viene generata facendo il diff tra il preexisting_graph e il grafo corrente.
 
     * TODO: aggiungere un metodo per fare il merge. Bisogna salvare le informazioni sulle entità fuse da riutilizzare in fase di generazione della provenance.

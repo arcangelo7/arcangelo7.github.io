@@ -174,7 +174,7 @@ SELECT ?snapshot ?time ?responsibleAgent ?updateQuery ?primarySource ?descriptio
 
 {% endraw %}
 
-Ho scoperto che, per pura casualità, i file che avevo realizzato per i test erano triple, non quadruple. time-agnostic-library permette già di fare query su provenance in triple se è su file. Non ho fatto test su triplestore, dove invece ci sono quadruple, però tutto lascia pensare che funzionerebbe anche lì. In ogni caso, la flag is\_quadstore nel file di configurazione viene usata per modificare la query qui sopra
+Ho scoperto che, per pura casualità, i file che avevo realizzato per i test erano triple, non quadruple. time-agnostic-library permette già di fare query su provenance in triple se è su file. Non ho fatto test su triplestore, dove invece ci sono quadruple, però tutto lascia pensare che funzionerebbe anche lì. In ogni caso, la flag is_quadstore nel file di configurazione viene usata per modificare la query qui sopra
 
 **AIUCD2024**
 

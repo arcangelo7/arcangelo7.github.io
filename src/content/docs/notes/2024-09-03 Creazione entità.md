@@ -9,7 +9,7 @@ editUrl: false
 
 * Lo script che genera l’RDF a partire dal dump ora genera in parallelo i singoli file separatamente e poi li fonde in parallelo alla fine. In questo modo, il processo è più veloce perché si elimina il problema dei lock e della lettura di file durante la generazione.
   * Problema esaurimento inodes: merge ogni 1000 file.
-* Parametro opzional prefer\_self in merge di BibliographicResource (BibliographicEntity) che ignora ar\_list e re\_list di other se presenti in self. L’ho messo solo in BibliographicResource  e nelle classi genitori, non in quelle sorelle (Identifier ecc). Mi sembrava un over-engineering considerato che non ne prevedo l’uso (YAGNI), anche se mi rendo conto che sia poco elegante.
+* Parametro opzional prefer_self in merge di BibliographicResource (BibliographicEntity) che ignora ar_list e re_list di other se presenti in self. L’ho messo solo in BibliographicResource  e nelle classi genitori, non in quelle sorelle (Identifier ecc). Mi sembrava un over-engineering considerato che non ne prevedo l’uso (YAGNI), anche se mi rendo conto che sia poco elegante.
 
 ```python
     @accepts_only('br')
@@ -98,7 +98,7 @@ editUrl: false
     * 47:14:43 per fonderli nei file
     * poche ore per fonderli sul triplestore
 
-**oc\_ocdm**
+**oc_ocdm**
 
 * `FilesystemCounterHandler`
 

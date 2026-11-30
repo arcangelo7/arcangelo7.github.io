@@ -15,7 +15,7 @@ editUrl: false
 * Il generatore di CSV si occupa ora anche di correggere l’ordine dei ruoli in caso ci sia un numero di ultimi ruoli diverso da uno o un ruolo abbia come successivo se stesso.
 * La generazione dei CSV può avvenire il parallelo.
 * Risolto un bug in Meta per cui a volte non veniva creata la pagina iniziale o finale nel caso di risorse con una sola pagina.
-  * csv\_generator corregge l’errore se lo incontra
+  * csv_generator corregge l’errore se lo incontra
 
 ### Sapevate che sto facendo un dottorato?
 

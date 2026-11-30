@@ -77,7 +77,7 @@ paths.</p>
 
 * Noi per campi tipo abstract dovremmo restituire il campo vuoto o non dovremmo proprio restituire il campo?
   ![Pasted image 20260522234723.png](../../../assets/notes/attachments/pasted-image-20260522234723.png)
-  Quel topic\_1 dovrebbe essere un local\_identifier, quindi un IRI, giusto? In ogni caso, la documentazione è incompleta, mancano tutte le altre proprietà dei topic, come ad esempio gli identificatori esterni e le label.
+  Quel topic_1 dovrebbe essere un local_identifier, quindi un IRI, giusto? In ogni caso, la documentazione è incompleta, mancano tutte le altre proprietà dei topic, come ad esempio gli identificatori esterni e le label.
 
   In generale, a me sembra che la documentazione testuale non sia aggiornata, per esempio, declared affiliations, funding, relevant organizations, nella documentazione testuale sono liste di identificatori, mentre nella documentazione OpenAPI sono liste di oggetti.
 

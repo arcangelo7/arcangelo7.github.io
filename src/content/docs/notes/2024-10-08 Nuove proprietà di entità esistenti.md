@@ -39,9 +39,9 @@ editUrl: false
 
 {% raw %}
 \# Before
-lines.append(f"OPTIONAL{{?{subject\_reference} {predicate} ?{plain\_object\_reference}.")
-lines.append(f"OPTIONAL{{BIND(ENCODE\_FOR\_URI(STR(?{plain\_object\_reference})) as ?{object\_reference}\_encoded)}}")
-lines.append(f"FILTER(!BOUND(?{object\_reference}\_encoded) || !BOUND(?{plain\_object\_reference}) || ENCODE\_FOR\_URI(STR(?{plain\_object\_reference})) = ?{object\_reference}\_encoded)")
+lines.append(f"OPTIONAL{{?{subject_reference} {predicate} ?{plain_object_reference}.")
+lines.append(f"OPTIONAL{{BIND(ENCODE_FOR_URI(STR(?{plain_object_reference})) as ?{object_reference}\_encoded)}}")
+lines.append(f"FILTER(!BOUND(?{object_reference}\_encoded) || !BOUND(?{plain_object_reference}) || ENCODE_FOR_URI(STR(?{plain_object_reference})) = ?{object_reference}\_encoded)")
 
 ```
     # After
@@ -77,6 +77,6 @@ lines.append(f"FILTER(!BOUND(?{object\_reference}\_encoded) || !BOUND(?{plain\_o
 
 ## Domande
 
-* Perchè Tijs si è preoccupato di fare ENCODE\_FOR\_URI per gli oggetti?
+* Perchè Tijs si è preoccupato di fare ENCODE_FOR_URI per gli oggetti?
 * è permesso dato un sbirciatina ai dati di partenza?
 * I still don't known what to do with views

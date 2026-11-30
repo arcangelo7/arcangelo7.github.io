@@ -7,7 +7,7 @@ editUrl: false
 
 * Ora il software per aggiornare la provenance di COCI converte sempre le stringhe di tempo “**naive**” in **UTC** dato un **fuso orario**, che nel nostro caso è “Europe/Rome”.
   * La conversione tiene conto dell’**ora solare**. Ad esempio, se il fuso orario è “Europe/Rome”, dopo il 27 marzo 2022 e prima del **30 ottobre** **2022** vengono tolte due ore, dopo il 30 ottobre 2022 viene tolta un’ora. Questo avviene grazie alla libreria **pytz**, che ha un registro con tali informazioni.
-* **oc\_ocdm** **7.1.3** genera provenance consapevole del **fuso orario**, localizzando l’ora locale in **UTC**. Ad esempio, in Italia:
+* **oc_ocdm** **7.1.3** genera provenance consapevole del **fuso orario**, localizzando l’ora locale in **UTC**. Ad esempio, in Italia:
   * 2022-10-25T20:13:00 → 2022-10-25T**18**:13:00+00:00
   * 2022-11-01T20:13:00 → 2022-11-01T**19**:13:00+00:00
 * Ho scritto del software per **convertire** la **provenance** da **CSV** a **nquads** e ho recuperato l’archivio in nquads mancante.
@@ -41,4 +41,4 @@ editUrl: false
   * Cosa indica il primo intervallo laddove ci sono due intervalli?
 * In teoria esiste un’operazione dell’API di DOI per ottenere il nome dell’agenzia che ha registrato il DOI, ma questa operazione ritorna risultati sbagliati.
   * Ad esempio: [https://doi.org/ra/10.2108/zsj.21.69](https://doi.org/ra/10.2108/zsj.21.69) ritorna Crossref, ma il DOI non è su Crossref
-* Aggiunge doiprefix su Datacite, OCDM e oc\_ocdm
+* Aggiunge doiprefix su Datacite, OCDM e oc_ocdm

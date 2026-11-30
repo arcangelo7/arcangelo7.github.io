@@ -41,7 +41,7 @@ Ce l'abbiamo un anno e mezzo per produrre il prossimo dump?\
   * RDFLib viene usato esclusivamente per il parsing e la trasformazione dei file di mapping RML/R2RML
   * Pyoxigraph (pyoxigraph.Store) viene usato solo come formato di output alternativo per le triple materializzate
     * materialize() restituisce un rdflib.Graph() con le triple generate
-    * materialize\_oxigraph() restituisce un pyoxigraph.Store() con le triple generate
+    * materialize_oxigraph() restituisce un pyoxigraph.Store() con le triple generate
 
 ### Ruben uno di noi
 
@@ -65,7 +65,7 @@ Ce l'abbiamo un anno e mezzo per produrre il prossimo dump?\
 
 ![Pasted image 20260321111201.png](../../../assets/notes/attachments/pasted-image-20260321111201.png)
 
-[https://opencitations.github.io/repository\_setup\_guides/licensing/reuse\_compliance/](https://opencitations.github.io/repository_setup_guides/licensing/reuse_compliance/)
+[https://opencitations.github.io/repository_setup_guides/licensing/reuse_compliance/](https://opencitations.github.io/repository_setup_guides/licensing/reuse_compliance/)
 
 [https://api.reuse.software/projects](https://api.reuse.software/projects) Esistono solo 3824 progetti compliant e 1 di questi è il mio. Oppure l'API non è più mantenuta anche perché la Free Software Foundation Europe sta avendo problemi finanziari: [https://fsfe.org/news/2026/Cnews-20260316-01.en.html](https://fsfe.org/news/2026/Cnews-20260316-01.en.html)
 

@@ -5,7 +5,7 @@ editUrl: false
 
 ## Novità
 
-**oc\_ocdm**
+**oc_ocdm**
 
 * Ho aggiunto il gestore dei contatori che utilizza SQLite, utile per la gestione degli snapshot di provenance delle citazioni
 * Il `ProvSet` accetta un nuovo parametro di inizializzazione, `custom_counters`, un dizionario nella forma `{’nome_abbreviato_entità’: ContatoreDaUtilizzare(argomenti)}`
@@ -41,4 +41,4 @@ L’Open AIRE Research Graph non è semantico according to Andrea. Questo rende 
 ## Domande
 
 * La tabella in SQLLite contenente le informazioni sul numero degli snapshot usa come chiave primaria il nome dell’entità e non un identificatore globale a sé. Va bene lo stesso?
-* CNC produce i dati in Scholix, tra i vari formati, ma Scholix non viene gestito da oc\_ocdm. Dovrebbe?
+* CNC produce i dati in Scholix, tra i vari formati, ma Scholix non viene gestito da oc_ocdm. Dovrebbe?

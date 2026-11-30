@@ -7,9 +7,9 @@ editUrl: false
 
 **Meta**
 
-* Ho reso più robusta la gestione di formati multipli in lettura in oc\_ocdm. In precedenza, in caso di errore, i file non venivano chiusi. Inoltre, vengono generati log specifici per gli errori, invece di concatenare messaggi di errore
+* Ho reso più robusta la gestione di formati multipli in lettura in oc_ocdm. In precedenza, in caso di errore, i file non venivano chiusi. Inoltre, vengono generati log specifici per gli errori, invece di concatenare messaggi di errore
   * Stesso discorso per lo storer
-* Ho dovuto attivare l’autenticazione a due fattori su PyPI di OpenCitations per caricare la nuova versione di oc\_ocdm
+* Ho dovuto attivare l’autenticazione a due fattori su PyPI di OpenCitations per caricare la nuova versione di oc_ocdm
 * Sono riuscito a far coincidere il numero di triple nell’RDF
 * Ho generalizzato quello che facevo per le date di pubblicazione a tutti i predicati: se presenti con valori diversi, il log tiene traccia di ciò, se assenti, il log tiene traccia di ciò. In entrambi i casi, l’RDF viene allineato al triplestore
 * Allineamento
@@ -17,10 +17,10 @@ editUrl: false
   * Se inizialmente ha avuto senso pensare di creare uno script che aggiusta i dati in RDF a partire dal triplestore, ora che mi sono accorto della necessità di raggruppare i dati per entità prima di procedere all’allineamento, ha più senso generare direttamente l’rdf di Meta dai dati del triplestore anziché aggiustare quello esistente. Lo script per l’allineamento viene quindi usato solo per controllare che errori esistono e la loro tipologia. In caso di errore, si procedere a generare l’rdf da zero.
   * Ho creato uno script che copia la provenance da source a dest
 * Meta non gestisce bene omid in input, perché gli omid hanno prefissi diversi da quelli assegnati ai processi
-  * Avevo già gestito il problema in passato per la provenance, ora ho modificato oc\_ocdm per gestire il problema in maniera generalizzata
-  * Quando viene istanziato il CounterHandler, viene specificato anche il supplier\_prefix. Dopodiché, i metodi set\_counter, counter\_incrementer e read\_counter estraggono autonomamente il supplier prefix dall’URI della risorsa, lo confrontano con quello generale del counter\_handler (utile in caso di nuove entità) e, se è diverso,  lo sostituiscono nel percorso dell’info\_dir
+  * Avevo già gestito il problema in passato per la provenance, ora ho modificato oc_ocdm per gestire il problema in maniera generalizzata
+  * Quando viene istanziato il CounterHandler, viene specificato anche il supplier_prefix. Dopodiché, i metodi set_counter, counter_incrementer e read_counter estraggono autonomamente il supplier prefix dall’URI della risorsa, lo confrontano con quello generale del counter_handler (utile in caso di nuove entità) e, se è diverso,  lo sostituiscono nel percorso dell’info_dir
     * Ho testato sia i dati che la provenance in questo scenario e in multiprocessing
-* In oc\_ocdm, il semaforo rimane rosso per tutta l’elaborazione di un file, dalla lettura, alla modifica, alla scrittura
+* In oc_ocdm, il semaforo rimane rosso per tutta l’elaborazione di un file, dalla lettura, alla modifica, alla scrittura
   * Questo rende Meta estremamente più lenta maggiore è il numero di processi
     * 88: circa 4 file in una notte
     * 8: circa 150 file in una notte

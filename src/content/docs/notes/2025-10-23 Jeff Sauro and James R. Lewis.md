@@ -15,7 +15,7 @@ editUrl: false
   * **Onestà scientifica**: Gli autori ammettono che il loro studio del 2009, pur essendo stato molto citato e influente, si è rivelato non corretto alla luce dei dati successivi.
   * **Non ci sono alternative convincenti**: Non esistono prove solide che il SUS misuri qualcosa di più complesso dell'usabilità generale. Meglio usarlo come punteggio unico piuttosto che cercare di estrarre informazioni che probabilmente non ci sono.
 * Ho reso più autoesplicativa l'immagine del SUS, del box plot, evidenziando in blu scuro la linea della mediana in maniera tale che faccia più contrasto sia nel box dei tecnici che arancione che in quello degli end user che è azzurro. Poi ho aggiunto una didascalia in basso per spiegare i vari elementi del box e come vengono calcolati, oltre ovviamente a rimuovere le sottometriche.
-  ![sus\_visualizations.png](../../../assets/notes/attachments/sus_visualizations.png)
+  ![sus_visualizations.png](../../../assets/notes/attachments/sus_visualizations.png)
 * Similmente, ho cercato di rendere la distinzione tra le varie sottometriche del grafico a barre più leggibile nel caso in cui il grafico venga stampato in bianco e nero. L'ho fatto aggiungendo delle lineette diverse per ogni sottometrica e dando un bordo nero ai numeri delle percentuali per renderli più leggibili su qualunque sfondo: ![Pasted image 20251018162702.png](../../../assets/notes/attachments/pasted-image-20251018162702.png)
 * Analisi delle durate
   * Jeff Sauro and James R. Lewis. 2010. Average task times in usability tests: what to report? In Proceedings of the SIGCHI Conference on Human Factors in Computing Systems (CHI '10). Association for Computing Machinery, New York, NY, USA, 2347–2350. [https://doi.org/10.1145/1753326.1753679](https://doi.org/10.1145/1753326.1753679)
@@ -46,7 +46,7 @@ editUrl: false
           1. Gradi di libertà (df = degrees of freedom) df = n - 1. Perché n-1? il numero di valori che sono liberi di variare quando calcoli una statistica, ovvero tutti meno la media, per via della formula della deviazione standard, in cui per calcolare gli scarti dalla media devi prima calcolare la media, quindi quel valore non può cambiare.
              Std = √\[ Σ(xᵢ - x̄)² / (n-1) ]
           2. Livello di confidenza desiderato, ovvero 95% nel nostro caso.
-             C'è una tabella da consultare: [https://en.wikipedia.org/wiki/Student%27s\_t-distribution#Table\_of\_selected\_values](https://en.wikipedia.org/wiki/Student%27s_t-distribution#Table_of_selected_values)
+             C'è una tabella da consultare: [https://en.wikipedia.org/wiki/Student%27s_t-distribution#Table_of_selected_values](https://en.wikipedia.org/wiki/Student%27s_t-distribution#Table_of_selected_values)
       * Standard Error = Std / √n (errore standard della media)
 * Io sinceramente rimuoverei del tutto la stima dei tempi massimi che avevo fatto, perché è arbitraria e mi espone a delle obiezioni ovvie, come ad esempio il fatto che dato che questi numeri erano troppo alti rispetto alla durata attuale dei task io li ho scelti apposta troppo alti per non far fallire i task. Secondo me conviene fare per l'analisi quantitativa la stessa cosa che abbiamo fatto per l'analisi qualitativa, cioè lasciare che la verità emerga dai dati. Dai dati emerge che c'è molta variabilità su alcuni task e quindi sono i task sui quali lavorare di più, togliendo completamente l'informazione inutile e controproducente dei tempi massimi. Anche perché in questo modo potrei considerare come task che hanno avuto successo i task che hanno sforato i tempi massimi, semplificando anche gli istogrammi e la lettura dei risultati.
 * Nuovi grafici per grounded analysis
@@ -136,7 +136,7 @@ stop
 Io ci farei un workshop su sta roba perché è veramente utile.
 
 ![snowballing.png](../../../assets/notes/attachments/snowballing.png)
-![ocdm\_change\_tracking.png](../../../assets/notes/attachments/ocdm_change_tracking.png)
+![ocdm_change_tracking.png](../../../assets/notes/attachments/ocdm_change_tracking.png)
 
 # Domande
 

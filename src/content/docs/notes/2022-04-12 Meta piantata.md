@@ -55,7 +55,7 @@ editUrl: false
   * Ci sono stati nuovamente problemi di RAM, questa volta causati dal Creator e dalla generazione della provenance. Ecco come li ho aggirati:
     * Ho delegato ai processi figli e non al processo genitore il salvataggio dei dati e della provenance su file e triplestore. In questo modo, ogni processo deve smaltire i propri dati prima che venga generato un ulteriore processo. In precedenza, i dati da salvare venivano messi in coda nel processo genitore, accumulandosi indefinitivamente.
     * I dati vengono sempre salvati in sequenza, ma tramite lock nei processi figli e non tramite coda nel processo genitore.
-    * Nelle condizioni attuali, utilizzare 11 processi (10+1) consuma circa 34 su 67G. Considerando anche gli altri processi attivi, tra cui 4G per il triplestore, mi è capitato di vedere appena 2G liberi su oc\_ficlit.
+    * Nelle condizioni attuali, utilizzare 11 processi (10+1) consuma circa 34 su 67G. Considerando anche gli altri processi attivi, tra cui 4G per il triplestore, mi è capitato di vedere appena 2G liberi su oc_ficlit.
 
   * Devo rivedere molto al ribasso le stime sul tempo previsto in multi-processing.
     * Dopo la preparazione al multiprocessing, Meta parte da un triplestore che pesa 12G contenente 69,361,978 di triple. In questo triplestore sono già presenti tutti gli autori, tutti i publisher e le venue.
@@ -70,13 +70,13 @@ editUrl: false
     * Il tempo stimato attuale, dopo 12 ore di esecuzione con 5 processi (4+1), è di 14,000 ore, ovvero 19 mesi. Sono stati processati appena 19 file su 39,997.
 
     * ~~Il paradosso è che, date queste condizioni, il single-process è molto più rapido del multi-process, perché per preparare il multi-process occorre costringere Meta a recuperare entità già esistenti e ad andare molto più lentamente.~~
-      * ~~In single-process oc\_ficlit ha processato 19 file in 54 minuti anziché 12 ore e il tempo stimato è di 1990 ore, ovvero circa 3 mesi.~~
+      * ~~In single-process oc_ficlit ha processato 19 file in 54 minuti anziché 12 ore e il tempo stimato è di 1990 ore, ovvero circa 3 mesi.~~
       * ~~Si potrebbe pensare che questo sia il migliore scenario e che non sia indicativo di come Meta opererà tra svariate settimane, ma non è così. Crossref salva negli stessi file dati relativi a entità simili, spesso perché hanno la stessa casa editrice. Pertanto, è più probabile trovare entità ripetute in file vicini che lontani.~~
       * ~~Operare in single-process ha un altro vantaggio: rende estremamente improbabile che il processo si interrompa durante la generazione dei file RDF o il caricamento sul triplestore (Infatti, Meta crasha solo se incontra un caso imprevisto nel dump, quindi durante il Curator. Tuttavia, se si opera in multi-process, è assai probabile che, mentre un processo crasha durante il Curator, un altro stia già salvando i dati.~~
 
   * Il grafico in Figura 1 mostra gli output dei vari passaggi del software di Meta e se un crash durante la loro generazione crei incongruenze tra i file e il triplestore.
 
-    * Curator → CSV temporanei, log, indici, info\_dir
+    * Curator → CSV temporanei, log, indici, info_dir
       * Un crash **non** crea incongruenze tra triplestore e file
     * Creator → graphset
       * Un crash **non** crea incongruenze tra triplestore e file
@@ -89,7 +89,7 @@ editUrl: false
 
     Figura 1. Workflow del software di Meta. Ogni passaggio riporta i relativi output e se un crash durante la loro generazione crei incongruenze tra i file e il triplestore.
 
-  * Risolto un bug devastante in crossref\_processing, che si verifica quando due coautori hanno lo stesso cognome e la stessa iniziale del nome (e.g. [http://doi.org/10.1001/2012.jama.11061](http://doi.org/10.1001/2012.jama.11061)).
+  * Risolto un bug devastante in crossref_processing, che si verifica quando due coautori hanno lo stesso cognome e la stessa iniziale del nome (e.g. [http://doi.org/10.1001/2012.jama.11061](http://doi.org/10.1001/2012.jama.11061)).
     * A entrambi viene assegnato lo stesso ORCID e diventano uno l’autore successivo dell’altro, generando un loop infinito.
     * Il bug si risolve imponendo come condizione che, se ci sono più autori con lo stesso cognome e la stessa iniziale del nome, l’ORCID va assegnato alla persona in cui nome case insensitive matcha perfettamente con il nome registrato su ORCID.
 * Ho cominciato a lavorare all’integrazione di time-agnostic-library con Apache Jena Fuseki:

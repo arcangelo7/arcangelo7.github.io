@@ -31,7 +31,7 @@ HERITRACE
 * Se si usa virtuoso, vengono escluse da tutte le query i named graph che contengono le triple predefinite di virtuoso
 
 * Virtuoso è solo un quadstore, non si può usare come triplestore: [https://github.com/openlink/virtuoso-opensource/issues/417](https://github.com/openlink/virtuoso-opensource/issues/417)
-  * Nuovi parametri di configurazine,  DATASET\_IS\_QUADSTORE, PROVENANCE\_IS\_QUADSTORE. Ora Heritrace gestisce anche quadruple. Tuttavia, lo fa di nascosto. All’utente vengono mostrate le stesse cose per triple e quadruple
+  * Nuovi parametri di configurazine,  DATASET_IS_QUADSTORE, PROVENANCE_IS_QUADSTORE. Ora Heritrace gestisce anche quadruple. Tuttavia, lo fa di nascosto. All’utente vengono mostrate le stesse cose per triple e quadruple
 
 * Ho spostato nello shacle gli elementi di modellazione (proprietà obbligatorie, valori multipli per proprietà) che stavo gestendo nello yaml. Ora lo yaml usa la chiave shapeper impostare regole di visualizzazione specifiche per una shape.
 

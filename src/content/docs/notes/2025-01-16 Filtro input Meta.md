@@ -8,7 +8,7 @@ editUrl: false
 ### Meta
 
 * Fusione BR 69.61% (3,178,369 / 4,566,013)
-  * [https://github.com/opencitations/oc\_meta/issues/38](https://github.com/opencitations/oc_meta/issues/38)
+  * [https://github.com/opencitations/oc_meta/issues/38](https://github.com/opencitations/oc_meta/issues/38)
 * Esiste lui: [https://www.springerprofessional.de/with-design-reinventing-design-modes/23680138?tocPage=1](https://www.springerprofessional.de/with-design-reinventing-design-modes/23680138?tocPage=1)
 * Script per preprocessare input per Meta (testato)
 
@@ -32,7 +32,7 @@ editUrl: false
 
   ```
 
-### oc\_ds\_converter
+### oc_ds_converter
 
 * Reintegrato DOI-ORCID index per la validazione dei DOI. Viene utilizzato prima di REDIS e delle API ma dopo il controllo nello storage locale, dove si trovano gli ORCID già incontrati in quel file.
   * La modifica è stata fatta per:

@@ -10,7 +10,7 @@ editUrl: false
     * Rimosse righe perfettamente identiche: 2,097,967
     * Rimosse righe identiche tenendo in considerazione id, autori ed editor in ordine diverso: 1,959,360
   * OROCI è in Meta
-* Aggiunto create\_arxiv a oc\_ocdm e a Meta
+* Aggiunto create_arxiv a oc_ocdm e a Meta
 * Software per generare l’input di Meta a partire dai dati forniti dal gruppo di OpenScience di Olga, Marta, Lorenzo e Sara.
   * Righe totali: 67,241,628
   * Righe senza duplicati: 15,148,903

@@ -14,7 +14,7 @@ Ho studiato tutta la documentazione di [**GitHub Actions**](https://docs.github.
   * I **log** generati dai workflow vengono **cancellati** dopo **90 giorni**. Pertanto, è conveniente generare dei log **autonomamente** da GitHub.
   * Non è documentato da nessuna parte (meno che in questo [issue](https://github.com/cli/cli/issues/4801)) ma è possibile creare massimo **150 issue** all’**ora** tramite API. Me ne sono accorto raggiungendo questo limite.
 
-* Sembra che sia possibile cancellare le issue tramite **GitHub CLI** ([https://cli.github.com/manual/gh\_issue\_delete](https://cli.github.com/manual/gh_issue_delete)), ma devo verificare. Stranamente, tale operazione non è possibile né tramite actions né tramite API.
+* Sembra che sia possibile cancellare le issue tramite **GitHub CLI** ([https://cli.github.com/manual/gh_issue_delete](https://cli.github.com/manual/gh_issue_delete)), ma devo verificare. Stranamente, tale operazione non è possibile né tramite actions né tramite API.
 
 * Ho aggiunto 1050 [issues](https://github.com/arcangelo7/issues/issues) a una repository vuota e la sua dimensione risulta essere 0 kb: [https://api.github.com/repos/arcangelo7/issues](https://api.github.com/repos/arcangelo7/issues). Sto indagando la presenza di un hard cap non documentato.
   * Ho trovato una repo con circa 119,000 issue chiuse, quindi credo di essere molto lontano dal cap, se ne esiste uno: [https://github.com/AdguardTeam/AdguardFilters/issues?q=is%3Aissue+is%3Aclosed](https://github.com/AdguardTeam/AdguardFilters/issues?q=is%3Aissue+is%3Aclosed)

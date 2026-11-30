@@ -8,7 +8,7 @@ editUrl: false
 ### Meta
 
 * Bug nella provenance dopo i merge dovuto a un bug nei contatori. Si riparte dall’ultima versione prima del merge
-  * RedisCounterHandler in oc\_ocdm
+  * RedisCounterHandler in oc_ocdm
     * Possibili aggiornamenti in batch
   * possibilità di specificare counter handler via classe a GraphSet e ProvSet
   * Meta usa Redis per i contatori

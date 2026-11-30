@@ -19,7 +19,7 @@ editUrl: false
 
 Lettera di motivazione:
 
-[https://docs.google.com/document/d/18hYUImpJ3UKHgf\_KX989JwuOF0ROK9XC51XVhrjXzC0/edit?usp=sharing](https://docs.google.com/document/d/18hYUImpJ3UKHgf_KX989JwuOF0ROK9XC51XVhrjXzC0/edit?usp=sharing)
+[https://docs.google.com/document/d/18hYUImpJ3UKHgf_KX989JwuOF0ROK9XC51XVhrjXzC0/edit?usp=sharing](https://docs.google.com/document/d/18hYUImpJ3UKHgf_KX989JwuOF0ROK9XC51XVhrjXzC0/edit?usp=sharing)
 
 ## Domande
 

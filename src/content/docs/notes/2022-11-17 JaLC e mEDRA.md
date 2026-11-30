@@ -53,7 +53,7 @@ editUrl: false
 
 **JALC**
 
-* L’API i JALC ritorna un campo chiamato ‘journal\_id\_list’, ma all’interno ci sono ID interni (e.g., [10.11514%252Finfopro.2008.0.138.0](https://api.japanlinkcenter.org/dois/10.11514%252Finfopro.2008.0.138.0)). Che ne faccio?
+* L’API i JALC ritorna un campo chiamato ‘journal_id_list’, ma all’interno ci sono ID interni (e.g., [10.11514%252Finfopro.2008.0.138.0](https://api.japanlinkcenter.org/dois/10.11514%252Finfopro.2008.0.138.0)). Che ne faccio?
 
 * JALC ha 5 tipi:
 

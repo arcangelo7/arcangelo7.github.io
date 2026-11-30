@@ -131,4 +131,4 @@ editUrl: false
 * [https://adho.org/2024/02/15/dsh-dh2023-conference-proceedings-call-for-papers/](https://adho.org/2024/02/15/dsh-dh2023-conference-proceedings-call-for-papers/)
 
   > Long articles of up to 6,000 words in length (notes & bibliography excluded) should take up theoretical issues in digital humanities or report on completed work, including at least preliminary evaluation of its results. While there is more room for shorter articles for description of work at earlier stages, we emphasize that short papers of no more than 2,000 words (notes & bibliography excluded) should make scholarly points and not merely report on DH project activities. All submissions will be evaluated by at least two independent referees.
-* L’articolo di Meta è stato pubblicato il 14 febbraio. È normale che il suo DOI non faccia ancora la redirezione? [https://doi.org/10.1162/qss\_a\_00292](https://doi.org/10.1162/qss_a_00292)
+* L’articolo di Meta è stato pubblicato il 14 febbraio. È normale che il suo DOI non faccia ancora la redirezione? [https://doi.org/10.1162/qss_a_00292](https://doi.org/10.1162/qss_a_00292)

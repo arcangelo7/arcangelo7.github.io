@@ -61,7 +61,7 @@ TOTAL size            :  121.8 GB
 
 DOI-ORCID index 2025: [https://doi.org/10.5281/zenodo.18881876](https://doi.org/10.5281/zenodo.18881876)
 
-### oc\_ds\_converter
+### oc_ds_converter
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;"><div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;"><div><strong style="display: block; color: #1f2328;">arcangelo7</strong><span style="font-size: 0.85em; color: #656d76;">Mar 5, 2026</span><span style="font-size: 0.85em; color: #656d76;"> &middot; </span><a href="https://github.com/opencitations/oc_ds_converter" style="font-size: 0.85em; color: #0969da; text-decoration: none;">opencitations/oc_ds_converter</a></div></div><div style="margin: 12px 0; color: #1f2328;"><p>build: migrate from poetry to uv package manager</p></div><div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85em;"><span style="font-family: monospace; color: #1a7f37; font-weight: 600;">+1229</span><span style="font-family: monospace; color: #cf222e; font-weight: 600;">-2461</span><a href="https://github.com/opencitations/oc_ds_converter/commit/2ffaab0e23fe18ccc414d4fb95fd061596da466b" style="color: #0969da; text-decoration: none; font-weight: 500;">2ffaab0</a></div></div>
 
@@ -113,8 +113,8 @@ BatchManager class (simple dict wrapper).</p>
 Normalize DOIs with prefix during index loading for consistent keys.
 Simplify orcid_finder to use in-memory cache populated by prefetch.</p></div><div style="display: flex; justify-content: space-between; align-items: center; font-size: 0.85em;"><span style="font-family: monospace; color: #1a7f37; font-weight: 600;">+78</span><span style="font-family: monospace; color: #cf222e; font-weight: 600;">-25</span><a href="https://github.com/opencitations/oc_ds_converter/commit/99e4f57685cea838e3d88cc9d1cfa804af86a785" style="color: #0969da; text-decoration: none; font-weight: 500;">99e4f57</a></div></div>
 
-Prima: orcid\_finder: 4-4.6s per file
-Dopo: orcid\_finder: 0.31-0.44s
+Prima: orcid_finder: 4-4.6s per file
+Dopo: orcid_finder: 0.31-0.44s
 
 #### Mistero misterioso
 
@@ -140,10 +140,10 @@ if not oc and getattr(self, "_redis_values_ra", None):
 Tradotto
 
 * Se c'è UN SOLO ORCID in tutto il file → assegnalo a questo autore
-* OPPURE se l'ORCID appare in raw\_index → assegnalo
+* OPPURE se l'ORCID appare in raw_index → assegnalo
 
 1. Caso "un solo ORCID": Se nel file ci sono 5000 item con 10 autori ciascuno, e solo UN autore ha l'ORCID, il codice lo assegnerebbe a TUTTI gli autori. Assurdo.
-2. Caso "ORCID in raw\_index": Ma se l'ORCID è già in raw\_index, allora lo step 2 avrebbe dovuto trovarlo! Se non l'ha trovato è perché il nome non matchava. E allora perché assegnarlo comunque? A quale autore?
+2. Caso "ORCID in raw_index": Ma se l'ORCID è già in raw_index, allora lo step 2 avrebbe dovuto trovarlo! Se non l'ha trovato è perché il nome non matchava. E allora perché assegnarlo comunque? A quale autore?
 
 E c'è anche un test per questo scenario
 

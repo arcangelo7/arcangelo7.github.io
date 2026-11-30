@@ -34,7 +34,7 @@ URI_GENERATOR_CLASS=default_components.meta_uri_generator.MetaURIGenerator
 
 * Ho notato che le dipendenze di oc-api sono in un requirements.txt. Questo è pericoloso, sia perché non sono indicate le versioni delle dipendenze, sia perché non c'è alcun sistema automatico che controlli se le dipendenze sono reciprocamente compatibili. Si rischiano bug estremamente difficili da debuggare. Propongo di passare a uv per il dependency management in tutta l'infrastruttura.
 * Ho notato che ramose è presente in oc-api non come dipendenza, ma come file python. No buono
-* [https://github.com/opencitations/oc\_api/pull/1](https://github.com/opencitations/oc_api/pull/1)
+* [https://github.com/opencitations/oc_api/pull/1](https://github.com/opencitations/oc_api/pull/1)
 
 ## Domande
 

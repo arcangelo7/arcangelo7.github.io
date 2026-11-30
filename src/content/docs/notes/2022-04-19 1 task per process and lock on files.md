@@ -12,7 +12,7 @@ editUrl: false
   * Ho individuato il principale **collo di bottiglia**: è lo **Storer**, che costretto a operare in maniera sequenziale blocca tutti gli altri processi.
     * La soluzione è imporre il **lock** non all’intero processo, ma solo allo specifico file modificato.
     * In questo modo, due processi si calpestano i piedi soltanto se hanno individuato sul triplestore una stessa entità preesistente da arricchire, un’eventualità possibile ma infrequente.
-    * Ho modificato sia il Reader che lo Storer di oc\_ocdm in locale, utilizzando la libreria [https://github.com/tox-dev/py-filelock](https://github.com/tox-dev/py-filelock) menzionata da Simone.
+    * Ho modificato sia il Reader che lo Storer di oc_ocdm in locale, utilizzando la libreria [https://github.com/tox-dev/py-filelock](https://github.com/tox-dev/py-filelock) menzionata da Simone.
       * ⚠️ Problema: mentre su Windows i file .lock vengono cancellati automaticamente, su UNIX ciò non avviene e non deve avvenire, per evitare la *race condition* (due processi che tengono un blocco su uno stesso file contemporaneamente).
 
         * In UNIX è possibile eliminare un file anche quando c'è un processo in corso che lo usa, quindi cancellare il lockfile **non** garantisce che nessun processo stia utilizzando quel blocco o che un processo sia in procinto di aprire un file e di appropriarsi di quel blocco.
@@ -25,7 +25,7 @@ editUrl: false
 
   * Ci sono 152,975 risorse bibliografiche nel dump di Meta con coautori registrati con lo stesso nome. Ecco quali casi ho riscontrato:
 
-    [files/homonymous\_coauthors.csv at main · arcangelo7/files](https://github.com/arcangelo7/files/blob/main/homonymous_coauthors.csv)
+    [files/homonymous_coauthors.csv at main · arcangelo7/files](https://github.com/arcangelo7/files/blob/main/homonymous_coauthors.csv)
 
     * Autore “Not Available” ([10.1007/s002770000280](https://api.crossref.org/works/10.1007/s002770000280))
       * Nel dump di Crossref la dicitura ‘not available’ compare 931 volte nei campi “author” e 1 volta nel campo “issue”.
@@ -49,10 +49,10 @@ editUrl: false
 
   * ~~Risolto un **bug** per cui, in caso di **estensione** della **sequenza ordinata** di **autori** o **editor** o di \*\*\*\*aggiunta del **titolo**, i **log** non tenevano traccia di queste modifiche.~~
 
-  * Ho scoperto che il **ProvSet** salvava tutti i delta a partire da zero, non dallo snapshot precedente, poiché non veniva specificato il **preexisting\_graph**.
+  * Ho scoperto che il **ProvSet** salvava tutti i delta a partire da zero, non dallo snapshot precedente, poiché non veniva specificato il **preexisting_graph**.
     * Adesso, per ogni entità **realmente** preesistente, viene recuperato il grafo preesistente.
     * Per non rallentare ulteriormente il processo, il Curator salva in un set i MetaID delle entità preesistenti, così che il Creator non faccia dei CONSTRUCT a vuoto.
-      * Subito prima che i wannabe\_id diventino dei MetaID, le entità i cui id **non** sono dei wannabe\_id sono **tutte** le entità preesistenti rilevanti per quel CSV. Questa funzionalità è stata testata.
+      * Subito prima che i wannabe_id diventino dei MetaID, le entità i cui id **non** sono dei wannabe_id sono **tutte** le entità preesistenti rilevanti per quel CSV. Questa funzionalità è stata testata.
     * Inoltre, in ogni file, il preexisting graph di ogni entità viene recuperato solo una volta e salvato per essere riutilizzato nel caso una stessa entità compaia più volte nello stesso file.
     * La generazione della provenance è stata testata.
 
@@ -93,10 +93,10 @@ editUrl: false
 ## Domande
 
 * Riprendo il discorso su un problema che era già emerso durante lo sviluppo di time-agnostic-library e che non è mai stato risolto.
-  * La funzione utilizzata da oc\_ocdm per hashare due grafi e confrontarli per computarne il delta è `rdflib.compare.to_isomorphic`.
+  * La funzione utilizzata da oc_ocdm per hashare due grafi e confrontarli per computarne il delta è `rdflib.compare.to_isomorphic`.
   * **Problema**: l’hash è sensibile ai datatype. Se si confrontano gli hash di grafi contenenti triple identiche meno che per la presenza/assenza del datatype, gli hash risultano diversi. Pertanto, vengono generati nuovi snapshot inutili.
-  * È assai probabile che software diversi da oc\_ocdm coinvolti nel workflow (e.g. rdflib, Blazegraph, SPARQLWrapper) normalizzino i letterali, aggiungendo o rimuovendo il datatype in maniera arbitraria e imprevedibile.
-  * oc\_ocdm aggiunge il datatype alle date, ma non alle stringhe.
-  * Ritengo che oc\_ocdm dovrebbe normalizzare i datatype, in modo da gestire i datatype in lettura nello stesso modo in cui farebbe in scrittura. Altrimenti si è in balia delle implementazioni esterne. Cosa ne pensate?
+  * È assai probabile che software diversi da oc_ocdm coinvolti nel workflow (e.g. rdflib, Blazegraph, SPARQLWrapper) normalizzino i letterali, aggiungendo o rimuovendo il datatype in maniera arbitraria e imprevedibile.
+  * oc_ocdm aggiunge il datatype alle date, ma non alle stringhe.
+  * Ritengo che oc_ocdm dovrebbe normalizzare i datatype, in modo da gestire i datatype in lettura nello stesso modo in cui farebbe in scrittura. Altrimenti si è in balia delle implementazioni esterne. Cosa ne pensate?
   * Temporaneamente, Meta rimuove il datatype solo dai letterali di tipo stringa quando ne recupera il grafo preesistente.
 * Ritenete che per i test su time-agnostic-library dovrei usare la versione gratuita di GraphDB anche se quella a pagamento ha un periodo di prova di 60 giorni?

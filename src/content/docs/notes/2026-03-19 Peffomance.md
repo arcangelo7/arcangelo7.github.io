@@ -5,7 +5,7 @@ editUrl: false
 
 ## La Novitade
 
-### oc\_ds\_converter
+### oc_ds_converter
 
 ```python
 @pytest.fixture(params=["redis", "sqlite", "inmemory"])
@@ -41,7 +41,7 @@ if isinstance(item['container-title'], list):
 	ventit = str(item['container-title'][0])
 ```
 
-[https://api.crossref.org/works/10.1007/978-3-030-00668-6\_8](https://api.crossref.org/works/10.1007/978-3-030-00668-6_8)
+[https://api.crossref.org/works/10.1007/978-3-030-00668-6_8](https://api.crossref.org/works/10.1007/978-3-030-00668-6_8)
 
 ```json
 "container-title": [
@@ -174,19 +174,19 @@ Tutto molto bello, e i publisher? In JALC in teoria non dovrei trovare nessun pr
 
 **10.18934** (Wiley vs società giapponese - probabile acquisizione/cambio editore):
 
-* 10.18934/jedca.11.3\_215
-* 10.18934/jscia.3.2\_299
-* 10.18934/jedca.11.2\_154
+* 10.18934/jedca.11.3_215
+* 10.18934/jscia.3.2_299
+* 10.18934/jedca.11.2_154
 
 **10.5834** (differenza: "Dental Health" vs "Oral Health"):
 
-* 10.5834/jdh.53.3\_188
-* 10.5834/jdh.49.2\_151
+* 10.5834/jdh.53.3_188
+* 10.5834/jdh.49.2_151
 * 10.5834/jdh.40.287
 
 JALC non ha un equivalente dell'endpoint /members di Crossref.
 
-JALC: /prefixes restituisce solo prefix, ra, siteId, updated\_date
+JALC: /prefixes restituisce solo prefix, ra, siteId, updated_date
 
 ```json
   {                                                       
@@ -206,7 +206,7 @@ has been removed from jalc_process.py.</p></div><div style="display: flex; justi
 
 ***
 
-I fixi su rimozione entità già presenti in Meta e duplicati in ds\_converter sembrano funzionare. In futuro, dovrei mettere nel ds\_converter anche la gestione del numero di righe dei file CSV, in modo da poter cancellare lo script di preprocessing di Meta in toto.
+I fixi su rimozione entità già presenti in Meta e duplicati in ds_converter sembrano funzionare. In futuro, dovrei mettere nel ds_converter anche la gestione del numero di righe dei file CSV, in modo da poter cancellare lo script di preprocessing di Meta in toto.
 
 ```bash
 (oc-meta) arcangelo@serverGrosso:/mnt/arcangelo/repositories/oc_meta$ uv run '/mnt/arcangelo/repositories/oc_meta/oc_meta/run/meta/preprocess_input.py' /mnt/arcangelo/meta_input_2026_03/jalc/input/ /mnt/arcangelo/meta_input_2026_03/input_preprocessed --redis-port 6390 --rows-per-file 1000 --workers 16
@@ -248,7 +248,7 @@ testing-only condition so the database is always cleaned</li>
 
 #### Tutta la verità sugli UPDATE in Qlever
 
-* Gli SPARQL UPDATE vengono salvati in un file separato chiamato \<index\_name>.update-triples. Questi dati non sono indicizzati come i dati principali.
+* Gli SPARQL UPDATE vengono salvati in un file separato chiamato \<index_name>.update-triples. Questi dati non sono indicizzati come i dati principali.
 * Ad ogni query, QLever deve combinare i dati dell'indice principale con i delta triples "al volo". Questo causa rallentamenti.
 * Stanno lavorando su un sistema di rebuild automatico in background, ma non è ancora pronto per la produzione.
 * Ora c'è l'opzione qlever rebuild-index
@@ -363,7 +363,7 @@ del knowledge graph (SPO, PSO, ecc.) senza mai toccare l'indice testuale.
 
 [**Righe 520-547**](https://github.com/ad-freiburg/qlever/blob/af00534dede7d8ef2b463e50135e66efd6ae7db3/src/engine/QueryPlanner.cpp#L520-L547)
 
-### meta\_prov\_fixer
+### meta_prov_fixer
 
 Non mi ricordavo se avessi applicato o meno le correzioni di provenance di Elia alla cartella RDF su cui stavo lavorando. per cui ho sentito la necessità di lanciare una dry run dello strumento di Elia per verificare se ci fossero problemi di conformità. Tuttavia, ho riscontrato l'assenza di una modalità di dry run efficiente e quindi ho chiesto a Elia il permesso di crearne una.
 
@@ -442,6 +442,6 @@ parallel BFS: 378.310s
 ### Domande
 
 * Ho introdotto il meccanismo di integrazione tra DOI ORCID INDEX e sorgente, nonché il meccanismo di normalizzazione dei nomi dei publisher, basato solo sul prefisso e non sul member, anche per JALC dove non erano presenti. Ha senso?
-* contributor\_list per JALC non viene usato, solo creator\_list. Ci piace?
+* contributor_list per JALC non viene usato, solo creator_list. Ci piace?
 * Gli studenti mi hanno chiesto un quinto laboratorio, ma mi sono accorto che il prossimo slot disponibile è l'8 aprile, cioè tra 3 settimane. Come mai? Io avevo intenzione di farlo tra 2 settimane, tra 3 mi sembra eccessivo.
 * I risultati del workshop?

@@ -132,7 +132,7 @@ head:
   * Il problema si verificava perché da qualche tempo a questa parte io non sto più facendo query SPARQL per ogni singola deduplicazione ma sto raccogliendo dal triplestore in un colpo solo all’inizio tutte le informazioni pertinenti per fare la deduplicazione e risolvendo in maniera ricorsiva tutte quanti gli identificatori e eventuali risorse collegate a cascata ma lo stavo facendo soltanto in un senso, cioè dai soggetti verso gli oggetti e mai dagli oggetti verso i soggetti, cosa che però è necessaria in un caso specifico ovvero quello in cui ci troviamo una risorsa nuova che non esiste all’interno del triplestore e che ha una venue che si esiste all’interno del triplestore e che quindi verrà deduplicata ma dato che volume e issue sono oggetti soltanto a partire dall’articolo e non a partire dalla venue, volume e issue non erano presenti nel grafo locale.
   * Questa modifica ha portato i tempi necessari per ottenere tutti quanti i dati necessari dal Triple Store e metterli in locale da una manciata di secondi a svariati minuti. Questo perché la quantità di contenitori può esplodere notevolmente. Se bisogna recuperare tutti quanti i possibili contenitori per ogni contenuto è possibile dover processare anche decine di migliaia di risorse poi inutilmente perché quelle che servono realmente in locale sono molte meno. Pertanto soltanto per ricostruire gli alberi di Volumi, Venue e Issue ho deciso di ricorrere a Query SPARQL sul Triple Store e non in locale.
   * Per quanto io sia riuscito a risolvere il problema della deduplicazione di volumi Venue Issue e accertare che il problema è risolto, tuttavia non sono riuscito a impedire nuove query SPARQL a ogni riprocessamento di dati già processati. Questa cosa avviene e continua ad avvenire perché, comunque, sul triplestore ci sono già dei volumi e delle Issue duplicate, quindi a ogni processamento è possibile che un articolo venga riassegnato a una diversa Issue o una Issue a un diverso volume. Questo comportamento, per quanto spiacevole, non è un bug e quindi non lo correggerò e tuttavia bisognerà correggere il problema a monte, ovvero la presenza di duplicate all’interno del triplestore per impedire che ciò avvenga.
-  * [https://github.com/opencitations/oc\_meta/issues/40](https://github.com/opencitations/oc_meta/issues/40)
+  * [https://github.com/opencitations/oc_meta/issues/40](https://github.com/opencitations/oc_meta/issues/40)
 
 * Aggiornata la documentazione nel README
 
@@ -162,7 +162,7 @@ head:
     * Ho creato un repository pubblico personale (arcangelo7/badges) che funge da contenitore per tutti i badge
     * Configurato l'action per:
       * Estrarre la percentuale di coverage dai test
-      * Generare un badge con nome univoco (skg-if-shacl-extractor\_coverage)
+      * Generare un badge con nome univoco (skg-if-shacl-extractor_coverage)
       * Salvare i dati nel repository personale usando un token personale
       * Il badge viene aggiornato automaticamente ogni volta che i test vengono eseguiti sul branch main
 
@@ -174,18 +174,18 @@ head:
 if: github.ref <mark class="sl-obs-highlight"> 'refs/heads/main' && matrix.python-version </mark> '3.9'
 uses: RubbaBoy/BYOB\@v1.3.0
 with:
-NAME: skg-if-shacl-extractor\_coverage
+NAME: skg-if-shacl-extractor_coverage
 LABEL: "Coverage"
 STATUS: ${{ env.COVERAGE }}
             COLOR: green
-            GITHUB_TOKEN: ${{ secrets.GIST\_PAT }}
+            GITHUB_TOKEN: ${{ secrets.GIST_PAT }}
 REPOSITORY: arcangelo7/badges
 ACTOR: arcangelo7
 {% endraw %}
 \`\`\`
 \- [https://github.com/arcangelo7/badges/blob/shields/shields.json](https://github.com/arcangelo7/badges/blob/shields/shields.json)
 
-### oc\_ds\_converter
+### oc_ds_converter
 
 * Ho scritto dei test per verificare che il DOI-ORCID funzionasse per l'aggiunta di ORCID agli autori che non ce l'hanno per JALC e ho verificato che funzionava già
 
@@ -202,7 +202,7 @@ ACTOR: arcangelo7
 * Revisione codice
 * Quarta label: to be processed, diversa da done, Specificato meglio che rejected vuil dire non in safe list
 * L’id dell’utente finisce nel was attributed to
-* Ho integrato oc\_validator
+* Ho integrato oc_validator
 * Posso mettere una variabile d’ambiente su GitHub per dire se sono in ‘development’ o ‘production’. In development si carica sulla sandbox di Zenodo, in production su Zenodo vero e proprio.
 * Le issue devonono essere marcate come deposit
 * Report html perché quello testuale non è chiaro.
@@ -215,12 +215,12 @@ ACTOR: arcangelo7
 
 * Quali identificativi accettiamo per il crowdsourcing?
   * Pensavo doi|isbn|pmid|pmcid|url?|wikidata|wikipedia|openalex per le risorse bibliografiche e orcid|ror|viaf|crossref per i responsible agents.
-  * strict\_sequenciality serve?
+  * strict_sequenciality serve?
   * Il feedback testuale non è chiaro
     * Conta da 0
     * CITS-CSV/META-CSV non sono chiari
     * The value in this field → fields?
     * Secondo me il report dovrebbe dire esplicitamente qual è l’errore
     * Il primo elemento della lista di errori non ha lo spazio [https://github.com/arcangelo7/crowdsourcing/issues/11](https://github.com/arcangelo7/crowdsourcing/issues/11)
-    * The submitted table in file "temp\_citations.csv" is not processable [https://github.com/arcangelo7/crowdsourcing/issues/16](https://github.com/arcangelo7/crowdsourcing/issues/16)
-  * self.strict\_sequentiality al momento non fa nulla
+    * The submitted table in file "temp_citations.csv" is not processable [https://github.com/arcangelo7/crowdsourcing/issues/16](https://github.com/arcangelo7/crowdsourcing/issues/16)
+  * self.strict_sequentiality al momento non fa nulla

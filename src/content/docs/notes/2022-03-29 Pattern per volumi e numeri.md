@@ -7,7 +7,7 @@ editUrl: false
 
 * Ho pubblicato la **documentazione** su come produrre **CSV** contenti metadati e citazioni per OCMeta e CROCI.
 
-* Ecco quali funzionalità di Meta sono state testate con successo su oc\_ficlit:
+* Ecco quali funzionalità di Meta sono state testate con successo su oc_ficlit:
   * Generazione dell’indice DOI-ORCID
   * Generazione della lista di publishers su Crossref.
   * Generazione della lista di DOI presenti su COCI.
@@ -28,7 +28,7 @@ editUrl: false
     * alphabets = `a-zà-öø-ÿ\u0430-я\u0391-ω`
       * basic latin, latin-1 supplement, cyrillic, greek
     * numero = `(?:№|no?(?!v)\.?|n[º°]\.?|n[uú]m(?:[eé]ro)?|number)`
-    * vi\_pattern **= `((?:[{alphabets}]*\d[{alphabets}\d]*|[ivxlcdm]+)(?:\s?(?:[{separators}]|and|\()\s?[{alphabets}\d]+\)?)*?)`**: 4, S10, 10S, 5B, 8S2, 7AB, 123-124, 1 and 2, 1&2, 1/2, 1S-2, 1/2/3, 1\_2, V, V-VI, I-6, 2(415) 2, 1(7), 7-8 (10), 7-8(10), 7-8 (10)
+    * vi_pattern **= `((?:[{alphabets}]*\d[{alphabets}\d]*|[ivxlcdm]+)(?:\s?(?:[{separators}]|and|\()\s?[{alphabets}\d]+\)?)*?)`**: 4, S10, 10S, 5B, 8S2, 7AB, 123-124, 1 and 2, 1&2, 1/2, 1S-2, 1/2/3, 1_2, V, V-VI, I-6, 2(415) 2, 1(7), 7-8 (10), 7-8(10), 7-8 (10)
 
         <aside>
         👉 In vi_pattern ogni combinazione prima del separatore deve contenere almeno un numero arabo o romano, onde evitare match universali
@@ -38,9 +38,9 @@ editUrl: false
     1. `[{alphabets}{separators}\s]+{vi_pattern}`: ovvero, parole e separatori e infine un numero di volume o issue. Alcuni sottoinsiemi notevoli:
        1. `\(?s(uppl([eéi]ment(ary|um)?))?\)?\s?(part)?\s?(s?{vi_pattern})?`: Supplement 1, Supplement s1, Supplementum 2, Supplimentary 2014, Supplément 1, Supplement Part 4
        2. `historica\svol\.\s\d+,\d+(-\d+)?`: Historica vol. 24,1-2, Historica vol. 4,2 (nonostante il termine vol., finora ho visto questo pattern comparire correttamente come issue)
-    2. `({vi_pattern}_)?({vi_pattern}\s)?[\(_]?supp?(plement|pl)?l?[\s\._]*({vi_pattern}|[{alphabets}])?\)?\.?`: sup1, 1\_suppl, Sup 1, Suppl.1, Suppl. 1, 1 Suppl, suppl\_1, Supl.A
+    2. `({vi_pattern}_)?({vi_pattern}\s)?[\(_]?supp?(plement|pl)?l?[\s\._]*({vi_pattern}|[{alphabets}])?\)?\.?`: sup1, 1_suppl, Sup 1, Suppl.1, Suppl. 1, 1 Suppl, suppl_1, Supl.A
     3. `[{alphabets}\d]*,?\s?part[\s_1]\d(\sof\s{vi_pattern})?(,\sno?\.\s?{vi_pattern})?`: “Part 2”, ”5, Part 1”,  ”6, Part 1 of 2”, ”4 Part 1”, “Part 1, No. 1”
-    4. `{vi_pattern}*[_\s]?pt?[_\s\.]{vi_pattern}`: Pt\_3, Pt 3, 3 pt 3, 3\_pt\_3, 12 P.2
+    4. `{vi_pattern}*[_\s]?pt?[_\s\.]{vi_pattern}`: Pt_3, Pt 3, 3 pt 3, 3_pt_3, 12 P.2
     5. `(ed|pt|d)\sinside(d|r)`: ED Insided
     6. `p(ublish\s)?a(head\sof\s)?p(rint)?`: Publish Ahead of Print, PAP
     7. `預刊文章`: 預刊文章 (significa prestampa in cinese)
@@ -49,7 +49,7 @@ editUrl: false
     10. `{vi_pattern}\s\[\+CDROM\]`: 4 \[+CDROM]
     11. `([{alphabets}]+\.)?[{alphabets}]+\.?`: Esp. ([10.11606/1807-5509202000034nesp051](https://doi.org/10.11606/1807-5509202000034nesp051)), n.esp
     12. `[{alphabets}]+-\d+`: PGI-4, PGIE-2, IE-7
-    13. `[{alphabets}]+(_[{alphabets}]+)+`: Clin\_Sect, Dermatol\_Sect, Electro\_Ther, Epidem\_State\_Me
+    13. `[{alphabets}]+(_[{alphabets}]+)+`: Clin_Sect, Dermatol_Sect, Electro_Ther, Epidem_State_Me
     14. {% raw %}`{numero}:?\s?{vi_pattern}(,?\s(\d{{4}}|\({vi_pattern}\)))?`{% endraw %}: № 12 2012 ([10.17513/ejnh.33863](https://doi.org/10.17513/ejnh.33863)), No. 8A, nº 1, N°7, numero 3, Number: 6
     15. `\d+\(\d+\)\d{4}`: 2(27)2017
     16. {% raw %}`([{alphabets}]+\s\d{{4}}\s)?\(?(jan(uary)?|feb(ruary)?|mar(ch)?|apr(il)?|may|jun(e)?|jul(y)?|aug(ust)?|sep(tember)?|oct(ober)?|(nov|dec)(ember)?|spring|summer|autumn|winter)(\s\d{{4}})?\)?`{% endraw %}: (July 2013) ([10.1515/jdrg-2013-0005](https://doi.org/10.1515/jdrg-2013-0005)), Index 1973 Mar
@@ -75,7 +75,7 @@ editUrl: false
       </aside>
 
     1. `issue[\.,]?\s{vi_pattern}`: issue 2
-    2. `({vi_pattern}\s)?e?sp?e?(ecial)?[\s_\-\.](issue)?(_number_)?[\s_-]?({vi_pattern})?(["“][{alphabets}\s]+?["”])?`: Special Issue 2, 1 special issue, Special Issue "Urban Morphology”, Special\_Issue\_Number\_2, Special-Issue-1, Special 13, Especial 2, esp.2,, spe.2, 1 S.2
+    2. `({vi_pattern}\s)?e?sp?e?(ecial)?[\s_\-\.](issue)?(_number_)?[\s_-]?({vi_pattern})?(["“][{alphabets}\s]+?["”])?`: Special Issue 2, 1 special issue, Special Issue "Urban Morphology”, Special_Issue_Number_2, Special-Issue-1, Special 13, Especial 2, esp.2,, spe.2, 1 S.2
     3. `\(s\)`: (S)
     4. `özel(\ssayı|\(special\))?(\s{vi_pattern})?`: Özel Sayı 5, ÖS1 (significa numero speciale in turco)
     5. `({numero}[{separators}\s]?)?hors[{separators}\s]série[{separators}\s]{vi_pattern}`: N° Hors série 10, Hors-série 5 (significa numero speciale in francese)
@@ -105,17 +105,17 @@ editUrl: false
        1. Idem.
     9. `\${[{alphabets}]+(\.[{alphabets}]+)?}`: \${articleBase.volume}
        1. Idem.
-    10. `[&\/_,:;\|`'#]\s\*{vi\_pattern}\`: .38,  /4, [#0](http://doi.org/10.4000/rccsar.108)
+    10. `[&\/_,:;\|`'#]\s\*{vi_pattern}\`: .38,  /4, [#0](http://doi.org/10.4000/rccsar.108)
         1. Il carattere iniziale viene rimosso
     11. `[\->+]{vi_pattern}`: >6, -1
         1. Boh. Rimuovere il segno che precede il numero non è garanzia di correggere l’informazione.
            1. issue >3: [10.1136/bjsm.37.3.197](http://doi.org/10.1136/bjsm.37.3.197) (non c’è alcun numero)
            2. issue -1: [10.1188/13.cjon.a1-a7](http://doi.org/10.1188/13.cjon.a1-a7) (ma il numero è il 2)
            3. issue >6: [10.1136/jcp.56.6.412](http://doi.org/10.1136/jcp.56.6.412) (non c’è alcun numero)
-           4. issue >90001: [10.1136/oem.60.suppl\_1.i40](http://doi.org/10.1136/oem.60.suppl_1.i40) (non c’è alcun numero)
+           4. issue >90001: [10.1136/oem.60.suppl_1.i40](http://doi.org/10.1136/oem.60.suppl_1.i40) (non c’è alcun numero)
            5. issue >14: [10.1242/dev.00531](http://doi.org/10.1242/dev.00531) (il numero è veramente il 14)
            6. issue -1: [10.1243/14680874jer511](http://doi.org/10.1243/14680874jer511) (il numero è veramente l’1)
-           7. Issue +1: La rivista Annals of Oncology \[issn:0923-7534] registra i supplementi come ‘+{numero\_supplemento}’: [10.1023/a:1008303300675](https://www.hal.inserm.fr/inserm-00765646v1/html_references)
+           7. Issue +1: La rivista Annals of Oncology \[issn:0923-7534] registra i supplementi come ‘+{numero_supplemento}’: [10.1023/a:1008303300675](https://www.hal.inserm.fr/inserm-00765646v1/html_references)
         2. Non avviene alcuna correzione.
     12. {% raw %}`{numero}?[{separators}]?\s?{vi_pattern}[&\/_,:;\|`'(\[{{]`{% endraw %}: "74,", "S10,", "1(3)/", "19`", No. 4.
         * Il carattere finale viene rimosso

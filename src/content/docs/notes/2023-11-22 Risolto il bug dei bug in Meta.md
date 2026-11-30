@@ -8,7 +8,7 @@ editUrl: false
 Meta
 
 * Ho individuato e risolto la fonte di tutti i problemi di concorrenza nei dump RDF.
-  * L’errore era in Meta. Infatti, lanciando un’operazione in multiprocessing nei test di oc\_ocdm non sono riuscito a riprodurlo.
+  * L’errore era in Meta. Infatti, lanciando un’operazione in multiprocessing nei test di oc_ocdm non sono riuscito a riprodurlo.
   * Oggetto condiviso tra tutti i processi che cambia una proprietà relativa al supplier prefix dinamicamente in ciascun processo. Isolando questo oggetto in ciascun processo il problema si è risolto.
 * Aggiustare la provenance
   * Problema fonte primaria

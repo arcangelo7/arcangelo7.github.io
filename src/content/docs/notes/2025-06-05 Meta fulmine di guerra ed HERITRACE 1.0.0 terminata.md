@@ -15,9 +15,9 @@ editUrl: false
   2. Come testare
   3. Come rilasciare una release (commit semantici)
 * Aggiornato il workflow per usare solo triplestore per dati e procenance. I dati non vengono più salvati su file
-* Tolto il parametro rdf\_output\_in\_chunks, mantenuto output\_rdf\_dir. Nuovo parametro generate\_rdf\_output di default a True.
+* Tolto il parametro rdf_output_in_chunks, mantenuto output_rdf_dir. Nuovo parametro generate_rdf_output di default a True.
   * Viene usato anche dal MetaEditor e dallo script per controllare i risultati di Meta
-* Nuovo parametro triplestore\_provenance\_url che fa da contraltare a triplestore\_url
+* Nuovo parametro triplestore_provenance_url che fa da contraltare a triplestore_url
 * Aggiornati i test per controllare i risultati sui triplestore e non sui file
 * Problema: come si fa con i CSV? In passato venivano generati da zero ogni volta a partire dall'RDF, ma ora l'RDF non c'è più
   * Soluzione: aggiungere i nuovi CSV a quelli storici precedentemente generati. Nuovo script di disambiguazione. Se un record esiste già lo sovrascrive con quello nuovo. Se si escludono a priori le entità preesistenti quest'ultimo caso non si verifica mai.
@@ -117,19 +117,19 @@ Aggiunte: 64586 Cancellazioni: 53746
 
 ## Time Agnostic Library
 
-* Finora related\_entities\_history in AgnosticEntity permetteva di individuare ricorsivamente entità oggetto collegate ed entità fuse collegate.
-* BREAKING CHANGE: parametri distinti include\_related\_objects, include\_merged\_entities, include\_reverse\_relations sia per distinguere i vari comportamenti, sia per aggiungere ricorsivamente le entità che hanno quella corrente come oggetto.
+* Finora related_entities_history in AgnosticEntity permetteva di individuare ricorsivamente entità oggetto collegate ed entità fuse collegate.
+* BREAKING CHANGE: parametri distinti include_related_objects, include_merged_entities, include_reverse_relations sia per distinguere i vari comportamenti, sia per aggiungere ricorsivamente le entità che hanno quella corrente come oggetto.
 * Servono 3 parametri separati per ragioni di efficienza in contesti diversi. Non ha sempre senso recuperare tutto.
 * Ho rimosso la funzionalità di cache che è contorta, obsoleta, poco funzionale, e da ripensare
 * Non c'è bisogno di adottare un parser custom per evitare il lock usando rdflib, perché rdflib ha risolto il problema nella versione 7.0.0 [https://github.com/RDFLib/rdflib/pull/2267](https://github.com/RDFLib/rdflib/pull/2267). Ho eliminato tutti i lock da time-agnostic-library e i test continuano a passare. Molto bene!
   * Le conseguenze
-    * Aggiornare oc\_ocdm
-      * pyshacl = "^0.30.1" (che dipende da rdflib). È compatibile con Python>3.9, quindi oc\_ocdm non è più compatibile con Python 3.7 e 3.8.
-      * Con l'occasione ho aggiunto il workflow di release automatica a oc\_ocdm + virtuoso con docker per i test
-    * Aggiornare rdflib\_ocdm
+    * Aggiornare oc_ocdm
+      * pyshacl = "^0.30.1" (che dipende da rdflib). È compatibile con Python>3.9, quindi oc_ocdm non è più compatibile con Python 3.7 e 3.8.
+      * Con l'occasione ho aggiunto il workflow di release automatica a oc_ocdm + virtuoso con docker per i test
+    * Aggiornare rdflib_ocdm
     * Ovviamente aggiornare HERITRACE. Ora, purtroppo non ho un benchmark per misurare il prima e il dopo, ma io una differenza sensibile nel caricamento delle pagine l'ho notata. Purtroppo però non è bastato a risolvere il problema del Time Vault, che rimane lentissimo ad aprirsi
 
-## rdlib\_ocdm
+## rdlib_ocdm
 
 * Rimossa dipendenza inutile da time-agnostic-library
 * Aggiunta copertura per redis counter handler e reader

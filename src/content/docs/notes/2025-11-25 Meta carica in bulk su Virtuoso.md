@@ -28,7 +28,7 @@ editUrl: false
 
 ![Pasted image 20251124234628.png](../../../assets/notes/attachments/pasted-image-20251124234628.png)
 
-## oc\_ocdm
+## oc_ocdm
 
 Altri miglioramenti di performance
 
@@ -58,13 +58,13 @@ for g in self.a_set.graphs():
 	cg.addN(item + (g.identifier,) for item in g)
 ```
 
-* Mi salvo le directory già create anziché fare os.makedirs(cur\_dir\_path, exist\_ok=True) ogni volta che comunque deve fare I/O.
-* Modifiche alla funzione upload\_all()
+* Mi salvo le directory già create anziché fare os.makedirs(cur_dir_path, exist_ok=True) ogni volta che comunque deve fare I/O.
+* Modifiche alla funzione upload_all()
   Sono stati aggiunti 4 nuovi parametri opzionali:
-  * separate\_inserts\_deletes: se True, gestisce INSERT e DELETE separatamente
-  * save\_inserts\_as\_nquads: se True, salva le INSERT come file .nq.gz compressi
-  * nquads\_output\_dir: directory di output per i file N-Quads (obbligatoria se save\_inserts\_as\_nquads=True)
-  * nquads\_batch\_size: numero di quad per file (default: 1.000.000)
+  * separate_inserts_deletes: se True, gestisce INSERT e DELETE separatamente
+  * save_inserts_as_nquads: se True, salva le INSERT come file .nq.gz compressi
+  * nquads_output_dir: directory di output per i file N-Quads (obbligatoria se save_inserts_as_nquads=True)
+  * nquads_batch_size: numero di quad per file (default: 1.000.000)
 
 ## Virtuoso utilities
 

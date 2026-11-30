@@ -12,7 +12,7 @@ editUrl: false
 * Ho fatto uno script per controllare se ci fossero righe invalide i cui id non sono coinvolti in citazioni e no, il 100% delle righe invalide è coinvolta in citazioni. Quindi le tengo senza venue
 * Involontariamente, aggiornare il workflow di Meta per Virtuoiso ha portato a galla bug altrimenti invisibili. Dalle query SPARQL salvate su file mi sono accorto che il triplestore veniva aggiornato multiple volte anche su esecuzioni successive dper le stesse risorse, cosa che dovrebbe accadere solo in presenza di conflitti.
   * Risolto un bug per cui le venue non venivano deduplicate correttamente. In pratica, ogni volta veniva creata una nuova venue con un nuovo omid e associata alla br, preesistente. Idem per volume e issue. Su Meta ci sono tante venue, volumi e issue isolati per questo motivo. Il problema si è verificato quando ho riscritto il codice di Meta in modo da fare un’unica query all’inizio e recuperare tutte le info da grafo in memoria. Quello che accadeva era che la venue nel CSV aveva la precedenza su quella nel triplestore. La venue nel triplestore veniva usata solo se il campo venue era vuoto. Ho aperto una issue su github.
-  * [https://github.com/opencitations/oc\_meta/issues/27](https://github.com/opencitations/oc_meta/issues/27)
+  * [https://github.com/opencitations/oc_meta/issues/27](https://github.com/opencitations/oc_meta/issues/27)
   * Mi sono accorto che Virtuoso non stava sempre deduplicando le risorse, perché la query sparql sugli id che utilizzava l’indice testuale accettava anche match parziali. Il numero di risorse restituito da tale query differiva ogni volta.
 
 ### HERITRACE

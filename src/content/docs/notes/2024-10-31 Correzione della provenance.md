@@ -73,7 +73,7 @@ editUrl: false
   * `inputType: “tag”`. Non è HTML5 ma direi che rende l’idea
   * Lavorerò successivamente a un modo carino per creare, visualizzare e modificare i tag, che non mi piacciono gli input text
 
-* APP\_TITLE = 'ParaText’ in config.py
+* APP_TITLE = 'ParaText’ in config.py
 
 * Nuova casistica da gestire: proprietà che hanno come possibile valore più di un template
 

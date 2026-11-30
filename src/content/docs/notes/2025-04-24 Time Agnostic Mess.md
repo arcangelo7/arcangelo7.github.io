@@ -39,7 +39,7 @@ editUrl: false
     * Contro: fragilità
 * Benchmark
 
-  * The Need for Better RDF Archiving Benchmarks: [https://inria.hal.science/hal-04389014v1/file/MEPDaW\_2023.pdf](https://inria.hal.science/hal-04389014v1/file/MEPDaW_2023.pdf)
+  * The Need for Better RDF Archiving Benchmarks: [https://inria.hal.science/hal-04389014v1/file/MEPDaW_2023.pdf](https://inria.hal.science/hal-04389014v1/file/MEPDaW_2023.pdf)
 
   * Idea: fare benchmark sulla provenance di OpenCitations Meta
     * Pro
@@ -55,8 +55,8 @@ editUrl: false
 
 ### Altro
 
-* Le famose guide: [https://github.com/opencitations/repository\_setup\_guides](https://github.com/opencitations/repository_setup_guides)
-* Virtuoso utilities: [https://github.com/opencitations/virtuoso\_utilities](https://github.com/opencitations/virtuoso_utilities)
+* Le famose guide: [https://github.com/opencitations/repository_setup_guides](https://github.com/opencitations/repository_setup_guides)
+* Virtuoso utilities: [https://github.com/opencitations/virtuoso_utilities](https://github.com/opencitations/virtuoso_utilities)
   * Virtuoso Docker Launcher
     * Quality of life
       * Calcolo automatico dei valori di buffer sulla base di [https://community.openlinksw.com/t/performance-tuning-virtuoso-for-rdf-queries-and-other-use/1692](https://community.openlinksw.com/t/performance-tuning-virtuoso-for-rdf-queries-and-other-use/1692)

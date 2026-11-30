@@ -56,11 +56,11 @@ editUrl: false
 
     ![attachments/41ccd421d9864972a2240ea2eb4516cb.png](../../../assets/notes/attachments/41ccd421d9864972a2240ea2eb4516cb.png)
 
-* Ho risolto un **bug** di **oc\_meta**, per cui, dato un MetaID, la funzione incaricata di recuperare altri **id associati** sul triplestore non considerava la possibilità che non ci fossero affatto altri id associati.
+* Ho risolto un **bug** di **oc_meta**, per cui, dato un MetaID, la funzione incaricata di recuperare altri **id associati** sul triplestore non considerava la possibilità che non ci fossero affatto altri id associati.
   * Di conseguenza, veniva creato un id vuoto “:”, che faceva crashare il Creator.
   * Fortunatamente, questo bug non ha avuto conseguenze ed è stato sufficiente risolverlo, senza riavviare il processo.
 
-* Risolto un **bug** di **oc\_meta** per cui la cache non veniva aggiornata **tempestivamente**, in quanto le **callback** non venivano eseguite subito dopo il termine di un future. Ciò aveva conseguenze anche sulla barra di caricamento, per cui sembrava che il processo richiedesse molto più tempo di quello realmente necessario.
+* Risolto un **bug** di **oc_meta** per cui la cache non veniva aggiornata **tempestivamente**, in quanto le **callback** non venivano eseguite subito dopo il termine di un future. Ciò aveva conseguenze anche sulla barra di caricamento, per cui sembrava che il processo richiedesse molto più tempo di quello realmente necessario.
   * La libreria `multiprocessing` di Python non possiede un vero e proprio metodo per triggerare una callback, a parte il parametro `callback` di `apply_async`, che però riceve come unico argomento il risultato del future e non è possibile passare altri argomenti.
   * Al contrario, la libreria `concurrent.futures` possiede la funzione `as_completed`, che triggera le callback appena una chiamata asincrona ritorna un risultato. Tuttavia, non posso usare `concurrent.futures` perché ho bisogno del parametro `maxtasksperchild` di `multiprocessing`.
   * **Soluzione**: integrare la callback direttamente alla fine della funzione lanciata come asincrona. L’unica rinuncia è la barra di caricamento, ma non è un problema, perché la cache stessa è una sorta di barra di caricamento.

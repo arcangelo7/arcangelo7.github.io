@@ -18,7 +18,7 @@ References: [https://api-stg.opencitations.net/index/v2/references/issn:2295-926
 
 ### SPARQL
 
-QLever cookbook: [https://github.com/opencitations/oc\_sparql/blob/main/AGENTS.md](https://github.com/opencitations/oc_sparql/blob/main/AGENTS.md)
+QLever cookbook: [https://github.com/opencitations/oc_sparql/blob/main/AGENTS.md](https://github.com/opencitations/oc_sparql/blob/main/AGENTS.md)
 
 ### Dump
 

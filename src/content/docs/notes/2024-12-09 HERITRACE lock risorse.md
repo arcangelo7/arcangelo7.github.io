@@ -7,7 +7,7 @@ editUrl: false
 
 * Controlli sugli id fusi (dati, provenance e triplestore) superati con successo
 * Il software per controllare i risultati della fusione delle risorse bibliografiche (dati, provenance e database) era troppo lento poiché apriva e chiudeva un file per ogni entità. Ho ottimizzato lo script raggruppando le entità per file, così da aprire e chiudere ciascun file una sola volta. Questo ha ridotto il tempo di esecuzione dei controlli da svariati giorni a poco più di un'ora.
-* [https://github.com/opencitations/oc\_meta/issues/37](https://github.com/opencitations/oc_meta/issues/37)
+* [https://github.com/opencitations/oc_meta/issues/37](https://github.com/opencitations/oc_meta/issues/37)
 
 ### HERITRACE
 
@@ -53,7 +53,7 @@ editUrl: false
 
 * Dopo aver gestito le entità orfane, ho identificato un caso particolare: i role in time. Pur non essendo tecnicamente orfani, ha senso eliminarli. La soluzione deriva dal fatto che trattiamo questi ruoli come "intermediate relation" nel sistema, ovvero come proxy tra due entità. Non siamo interessati al proxy in sé, ma alle entità che collega. Quindi, se un'entità viene classificata come proxy (intermediate relation), non ha senso mantenerla quando viene cancellata una delle entità agli estremi della relazione, che sia la risorsa bibliografica o l'agente. Nel sistema di controllo degli orfani, queste entità vengono gestite come le entità orfane, con le stesse opzioni configurabili: richiesta all'utente se cancellare o mantenere, cancellazione automatica o mantenimento automatico.
 
-### oc\_ocdm
+### oc_ocdm
 
 ### time-agnostic-library
 

@@ -580,7 +580,7 @@ license.</p>
   </div>
 </div>
 
-[https://opencitations.github.io/virtuoso\_utilities/](https://opencitations.github.io/virtuoso_utilities/)
+[https://opencitations.github.io/virtuoso_utilities/](https://opencitations.github.io/virtuoso_utilities/)
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;">
   <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
@@ -602,7 +602,7 @@ license.</p>
   </div>
 </div>
 
-### oc\_ocdm
+### oc_ocdm
 
 ```python
 class IsomorphicGraph(ConjunctiveGraph):
@@ -674,7 +674,7 @@ La soluzione è usare SH.node seguito dalla shape dell'oggetto, in modo che il n
 | urllib3                                                                                                      | No             | No    | Sì   | Sì                 | Sì        |
 | pycurl                                                                                                       | Sì             | No    | Sì   | Sì                 | Sì        |
 | SPARQLWrapper                                                                                                | No             | No    | Sì   | No                 | No        |
-| [https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp) |                |       |      |                    |           |
+| [https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp](https://oxylabs.io/blog/httpx-vs-requests-vs-aiohttp) |
 
 | Libreria      | Chiusura connessioni    | Retry automatico        | Timeout granulare               | Autenticazione                |
 | ------------- | ----------------------- | ----------------------- | ------------------------------- | ----------------------------- |
@@ -746,7 +746,7 @@ Confronto con PyOxigraph: [https://github.com/oxigraph/oxigraph/discussions/1092
 | Parsing (Turtle)                                                                                                                                                                                                                    | 59,26 ms      | 19,57 ms           | **\~3x**  |
 | Query SPARQL                                                                                                                                                                                                                        | 752,35 ms     | 19,99 ms           | **\~38x** |
 | Serializzazione                                                                                                                                                                                                                     | 58,17 ms      | 5,56 ms            | **\~10x** |
-| Secondo me nella testa delle persone c'è che il bottleneck è solo il server, MA NON È COSÌ, il bottleneck è il client se usi RDFlib/SPARQLWrapper. Fare query SPARQL con SPARQLWrapper su QLever è come avere una Ferrari a metano. |               |                    |           |
+| Secondo me nella testa delle persone c'è che il bottleneck è solo il server, MA NON È COSÌ, il bottleneck è il client se usi RDFlib/SPARQLWrapper. Fare query SPARQL con SPARQLWrapper su QLever è come avere una Ferrari a metano. |
 
 <div style="border: 1px solid #d0d7de; border-radius: 8px; padding: 16px; margin: 8px 0; background: #ffffff; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif; color: #1f2328;">
   <div style="display: flex; align-items: center; gap: 12px; margin-bottom: 12px;">
@@ -801,9 +801,9 @@ L'ho inviato al repo ufficiale di Obsidian, se lo accettano comparirà tra i plu
 
 ## Domande
 
-### oc\_ocdm
+### oc_ocdm
 
-Perché pubblichiamo l'RDF in JSON-LD e non in NQuads? Serializzare in NQuads e anche deserializzare è molto più efficiente rispetto al JSON-LD. Oltre al fatto che è anche più resiliente rispetto a bug: ad esempio il bug del contesto che non viene incluso nel JSON-LD che oc\_ocdm risolve ricopiando i dati all'interno di un dataset aggiunge un overhead decisamente importante.
+Perché pubblichiamo l'RDF in JSON-LD e non in NQuads? Serializzare in NQuads e anche deserializzare è molto più efficiente rispetto al JSON-LD. Oltre al fatto che è anche più resiliente rispetto a bug: ad esempio il bug del contesto che non viene incluso nel JSON-LD che oc_ocdm risolve ricopiando i dati all'interno di un dataset aggiunge un overhead decisamente importante.
 
 ### Aldrovandi
 
@@ -843,9 +843,9 @@ Vogliamo la doppia validazione o vogliamo che le entità che possono comparire s
 
 * Ripubblicare dbpedia agnostica su Zenodo e si può usare time-agnostic-library su db pedia agnostica
 
-* oc\_ocdm
+* oc_ocdm
 
-  * Automatizzare mark\_as\_restored di default. è possibile disabilitare e fare a mano mark\_as\_restored.
+  * Automatizzare mark_as_restored di default. è possibile disabilitare e fare a mano mark_as_restored.
 
 * [https://opencitations.net/meta/api/v1/metadata/doi:10.1093/acprof:oso/9780199977628.001.0001](https://opencitations.net/meta/api/v1/metadata/doi:10.1093/acprof:oso/9780199977628.001.0001)
 
@@ -857,7 +857,7 @@ Vogliamo la doppia validazione o vogliamo che le entità che possono comparire s
 
 * embodiment multipli devono essere purgati a monte
 
-* Portare il Meta Editor fuori. oc\_editor
+* Portare il Meta Editor fuori. oc_editor
 
 * Modificare documentazione API aggiungendo omid
 
