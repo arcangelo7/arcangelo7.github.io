@@ -66,7 +66,7 @@ export default defineConfig({
 			},
 			logo: {
 				src: './src/assets/logo.png',
-				alt: 'PhD Journal Logo',
+				alt: 'Research Journal Logo',
 				replacesTitle: false,
 			},
 			favicon: '/favicon.png',

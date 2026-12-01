@@ -225,6 +225,11 @@ Per accelerare l'ingestione, riportano un metodo che chiamano **k-HDTCat**:
 
 Con questo metodo riportano di aver ingerito le 19,2 miliardi di triple di Wikidata a febbraio 2024 in 52 h vs 14,3 h di QLever.
 
+| Database | QLever completo | QLever ridotto | qEndpoint   |
+| -------- | --------------- | -------------- | ----------- |
+| Meta     | 7 h 6 min       | 5 h 54 min     | 21 h 52 min |
+| Index    | 8 h 27 min      | 6 h 57 min     | in corso    |
+
 ### Time-Agnostic-Library
 
 ![Pasted image 20261127223611.png](../../../assets/notes/attachments/pasted-image-20261127223611.png)
